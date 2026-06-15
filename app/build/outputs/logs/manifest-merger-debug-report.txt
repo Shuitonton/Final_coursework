@@ -1,371 +1,412 @@
 -- Merging decision tree log ---
 provider#androidx.core.content.FileProvider
-INJECTED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:36:9-44:20
+INJECTED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:56:9-64:20
 	android:grantUriPermissions
-		ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:40:13-47
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:60:13-47
 	android:authorities
-		INJECTED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml
-		ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:38:13-64
+		INJECTED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:58:13-64
 	android:exported
-		ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:39:13-37
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:59:13-37
 	android:name
-		ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:37:13-62
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:57:13-62
 manifest
-ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:2:1-46:12
-INJECTED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:2:1-46:12
-INJECTED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:2:1-46:12
-INJECTED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:2:1-46:12
-MERGED from [androidx.databinding:viewbinding:8.12.3] /Users/tontonmac/.gradle/caches/8.13/transforms/2569b3cb6725c3c5e679f894a9b2a1aa/transformed/viewbinding-8.12.3/AndroidManifest.xml:2:1-7:12
-MERGED from [com.google.android.material:material:1.12.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b4f12bc0ab93ed5f64281fe6a60aa107/transformed/material-1.12.0/AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /Users/tontonmac/.gradle/caches/8.13/transforms/014741e88103ebe8b60bfbc26b6fbf3a/transformed/constraintlayout-2.2.1/AndroidManifest.xml:2:1-9:12
-MERGED from [io.coil-kt:coil:2.7.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b7b919b5b9fc461212762cdf61207d5a/transformed/coil-2.7.0/AndroidManifest.xml:2:1-7:12
-MERGED from [io.coil-kt:coil-base:2.7.0] /Users/tontonmac/.gradle/caches/8.13/transforms/9665273f9c7ca4701dad504d015815fc/transformed/coil-base-2.7.0/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.appcompat:appcompat-resources:1.7.1] /Users/tontonmac/.gradle/caches/8.13/transforms/d5f37cf5c11c1eac51d92f8a95b57d1c/transformed/appcompat-resources-1.7.1/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.appcompat:appcompat:1.7.1] /Users/tontonmac/.gradle/caches/8.13/transforms/42097f7fe160032aabbd217263855502/transformed/appcompat-1.7.1/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.fragment:fragment-ktx:1.8.5] /Users/tontonmac/.gradle/caches/8.13/transforms/4008b8831e1ebe5af45279e9857bbe59/transformed/fragment-ktx-1.8.5/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.recyclerview:recyclerview:1.3.2] /Users/tontonmac/.gradle/caches/8.13/transforms/33f9de1db294280faa049dd450fbdb4d/transformed/recyclerview-1.3.2/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/tontonmac/.gradle/caches/8.13/transforms/ca8b17f82013a69b1c02153fe708feda/transformed/viewpager2-1.1.0-beta02/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.fragment:fragment:1.8.5] /Users/tontonmac/.gradle/caches/8.13/transforms/7fe99a274046c6d64f9570578170756d/transformed/fragment-1.8.5/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.activity:activity-ktx:1.10.1] /Users/tontonmac/.gradle/caches/8.13/transforms/5539a36dda6d5b6293cb890bd817dde2/transformed/activity-ktx-1.10.1/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.activity:activity:1.10.1] /Users/tontonmac/.gradle/caches/8.13/transforms/ed4dea482624f2796593655c230baf22/transformed/activity-1.10.1/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/932f4f4464ae5056bf6af0545337b413/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/10410b4728869653d7c7f94f56706690/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
-MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/tontonmac/.gradle/caches/8.13/transforms/8facc311f7e10637a54691b478af352e/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/tontonmac/.gradle/caches/8.13/transforms/df8af4ec1aa15f110e511f702c32919d/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.transition:transition:1.5.0] /Users/tontonmac/.gradle/caches/8.13/transforms/0dad8a661e00f147cd40a489ddeb418a/transformed/transition-1.5.0/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/3a717e928c3f7db3725c4df715bdbf1f/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/tontonmac/.gradle/caches/8.13/transforms/d53cba89a620a40b6e645fa590ad9629/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/tontonmac/.gradle/caches/8.13/transforms/fdcbefaecda4935f2fb3d813a0351689/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/e72e2a74bb01079dad6ad3108e8439f3/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.customview:customview:1.1.0] /Users/tontonmac/.gradle/caches/8.13/transforms/7b469c618db9281b3a37da5e9c8c3b99/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/13e2d2729870fad5512f8052ebddc07e/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.loader:loader:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/bf72a392d4f0c002132bf8c46d5affde/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a7db0a72a405c255d070569fad31d91/transformed/core-1.16.0/AndroidManifest.xml:17:1-30:12
-MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/tontonmac/.gradle/caches/8.13/transforms/d2db0f239ab0226e539fd771df6f52f5/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/tontonmac/.gradle/caches/8.13/transforms/f1d9d1cd563c1054036ecdaa569319f3/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/de7102fbced3e3a4ea023c7a5a09e543/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/77248fe3cbaa71678b733a2e6ee98124/transformed/lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/b5313e2bc097c4f6ea824c45657918c7/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:2:1-5:12
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/6483911c8d67f023dfbfe53e546f2d25/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/a0dcbcdc0503f80818de1007a88f787c/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:17:1-35:12
-MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/e8be02f40788ddc10b988ea97d3187ca/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/d95f2624fdd6d1c6c63181d58b4774b7/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/7f577c0aa5be7c2289e38567d7a38d30/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/8bfd8b11d1a448ac89160f0b093c6a71/transformed/lifecycle-livedata-ktx-2.8.7/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/e04192436b0a02005e2989c1b66d0aae/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/59a6d8283b350e915680b95c37ad2f70/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/c05a4676241c587f502f58404c970019/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
-MERGED from [androidx.core:core-ktx:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/bc7fa3c5601443b10dae23b2a8979454/transformed/core-ktx-1.16.0/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.core:core-viewtree:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ef4b113633704869558acec9cc0441bf/transformed/core-viewtree-1.0.0/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/02542ede569e78a470ca00df6944885f/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.cardview:cardview:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/0e09f3f4eb20c84e3f89722003f89d2e/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:17:1-55:12
-MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/tontonmac/.gradle/caches/8.13/transforms/44033c4d282a0c782d9951df9111bfe7/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
-MERGED from [androidx.tracing:tracing:1.2.0] /Users/tontonmac/.gradle/caches/8.13/transforms/1f13493252bdd608b6ee783b87391b26/transformed/tracing-1.2.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b47e82d4df701c789b9e3666f31046ab/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/tontonmac/.gradle/caches/8.13/transforms/cacc4a32dd89c968c750a663a981b182/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
-MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/tontonmac/.gradle/caches/8.13/transforms/439685e9f0ca8db1dc173ab44577efd4/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/tontonmac/.gradle/caches/8.13/transforms/ae3eafe0320b6411fcf934277faaf160/transformed/exifinterface-1.3.7/AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/eb6186f057a71c2d941e8fb31b3bf173/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/804bf51e18b03a789a66a453b53477ff/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.print:print:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/e93c4e0aef180ce4ed1096017ced2cbb/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/tontonmac/.gradle/caches/8.13/transforms/a2d00e3dd57fe29fc6faefa28f4d5ca5/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:2:1-66:12
+INJECTED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:2:1-66:12
+INJECTED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:2:1-66:12
+INJECTED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:2:1-66:12
+MERGED from [androidx.databinding:viewbinding:8.12.3] /Users/tontonmac/.gradle/caches/8.13/transforms/a80b98a38956537490c83f10cee7bfd3/transformed/viewbinding-8.12.3/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.material:material:1.12.0] /Users/tontonmac/.gradle/caches/8.13/transforms/dc4a161df5f3997c8e70095aa56c62e4/transformed/material-1.12.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /Users/tontonmac/.gradle/caches/8.13/transforms/10e854b48120157e929da49f19f383cd/transformed/constraintlayout-2.2.1/AndroidManifest.xml:2:1-9:12
+MERGED from [io.coil-kt:coil:2.7.0] /Users/tontonmac/.gradle/caches/8.13/transforms/eaa2e1093419d3f7a4ed15b1c022893c/transformed/coil-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-base:2.7.0] /Users/tontonmac/.gradle/caches/8.13/transforms/cef43bb2b6f04afaf0d740c7e7ac3154/transformed/coil-base-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] /Users/tontonmac/.gradle/caches/8.13/transforms/c306229ba57b5778f246f732397745a7/transformed/appcompat-resources-1.7.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.1] /Users/tontonmac/.gradle/caches/8.13/transforms/89b6823c97ee42787b8e92371b12ec3d/transformed/appcompat-1.7.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.fragment:fragment-ktx:1.8.5] /Users/tontonmac/.gradle/caches/8.13/transforms/978eb4f6642047f6564ecff603658650/transformed/fragment-ktx-1.8.5/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] /Users/tontonmac/.gradle/caches/8.13/transforms/a9d49d350294da98e65fe128cd9fc457/transformed/recyclerview-1.3.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/tontonmac/.gradle/caches/8.13/transforms/adb15f396bc53a800b7e9d6eac2f6564/transformed/viewpager2-1.1.0-beta02/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.fragment:fragment:1.8.5] /Users/tontonmac/.gradle/caches/8.13/transforms/c6f6dba560ae401b105ee8ff0663365a/transformed/fragment-1.8.5/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.10.1] /Users/tontonmac/.gradle/caches/8.13/transforms/9597b51ea761484543e400415ec2eb7a/transformed/activity-ktx-1.10.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.10.1] /Users/tontonmac/.gradle/caches/8.13/transforms/63ef6a65a6c4ef59673d99a2fe9cb3f8/transformed/activity-1.10.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] /Users/tontonmac/.gradle/caches/8.13/transforms/4b393df65cf7538566db301560a98457/transformed/swiperefreshlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/cd0a66574491429bc9f671f65920f62e/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/17e431a022a88c73ce85aa15abaabe6c/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/tontonmac/.gradle/caches/8.13/transforms/193065aba994fd9e2340ca3479c4dbaf/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/tontonmac/.gradle/caches/8.13/transforms/a013a7b5a25eb5e58c88c8778d918f69/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.5.0] /Users/tontonmac/.gradle/caches/8.13/transforms/0892268cdef8309b5f1ff059ec88c5c5/transformed/transition-1.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/706ec4806d8460549a08c2dad35ae116/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/tontonmac/.gradle/caches/8.13/transforms/16a1a51b9473767761ec9919c593337c/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/tontonmac/.gradle/caches/8.13/transforms/2c7669795460cf756ec00e518de32747/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ff35832117c3759585ae9b7c47f76b81/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] /Users/tontonmac/.gradle/caches/8.13/transforms/9d21c214c77cbe0ee121dd3cf7b6ebd7/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/5fe92b27166c68c6e74f44b0b8dc6bb3/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/60a55404c2d9b60c7446853b207a0dae/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b8a2a8627e380b233b4f33d157fdca31/transformed/core-1.16.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/tontonmac/.gradle/caches/8.13/transforms/cd16a7ee54a028ca5d2ffdf576064a75/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/tontonmac/.gradle/caches/8.13/transforms/699040a052bbcfbc4e368069567c888a/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/4f958c9feec95d3eacdbecad5ccfb141/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/1b40ec364565b009f47cd280cd93c521/transformed/lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/e15ada0aa5a2ae4987305891287c259d/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/3b4f3ff3c99be826db2fdcd9f279aa32/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/f8890526e38f7a8a31601793f476b29d/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/116670dbc6cac3fdbbe3dc250b347c78/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/1ec41374bcc9c908f10e6d74533a6102/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/220c6008ee87d5b51bd7c9df564631dd/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/11224c3e64822ad37ce0a12b9c068df8/transformed/lifecycle-livedata-ktx-2.8.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/ed1ff7c51c2d73da6008896fa14878f0/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/e901f042fafd64c60833e735de33a655/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/fb468525a04c047d5477183f0a624cee/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/abc33a47ae52caa1ee255eb5ea5d2087/transformed/core-ktx-1.16.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/83dc20760df6fdc8d1c35fe0feb23f04/transformed/core-viewtree-1.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/3940bdce2ed97d3590a9ef7ed6c0b5a5/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/0a45b40052c2200aaae1963d3126de6e/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/32f528eae9d23cf4993f8909e443f19f/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/tontonmac/.gradle/caches/8.13/transforms/27b07ca29790f6a92d3498b9b8920083/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ddb33b1770b4ad72de325368495789de/transformed/tracing-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/tontonmac/.gradle/caches/8.13/transforms/3852a969194ecd57f05fdf0b64adcbd1/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/tontonmac/.gradle/caches/8.13/transforms/78a640c8555c8b39c7e6c6b50434eb48/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/tontonmac/.gradle/caches/8.13/transforms/8f21b1a99fa981cb69a4c2a9154c41f5/transformed/exifinterface-1.3.7/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/4e19c0f546db553b355603a4a1913d77/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/dc73a5d4b77d7bb767ae6711dfdf1fae/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b1cfc7d4006a40c4ac34cfc7e5d77818/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/tontonmac/.gradle/caches/8.13/transforms/c5a8c7a404b8148eae9f86ec1ca39b70/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
 	package
-		INJECTED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml
+		INJECTED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml
 	android:versionName
-		INJECTED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml
+		INJECTED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml
 	xmlns:tools
-		ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:3:5-51
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:3:5-51
 	android:versionCode
-		INJECTED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml
+		INJECTED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml
 	xmlns:android
-		ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:2:11-69
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:2:11-69
 uses-permission#android.permission.INTERNET
-ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:5:5-67
+ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:5:5-67
 	android:name
-		ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:5:22-64
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:5:22-64
+uses-permission#android.permission.READ_MEDIA_IMAGES
+ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:6:5-76
+	android:name
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:6:22-73
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:7:5-8:38
+	android:maxSdkVersion
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:8:9-35
+	android:name
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:7:22-77
 application
-ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:7:5-45:19
-INJECTED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:7:5-45:19
-MERGED from [com.google.android.material:material:1.12.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b4f12bc0ab93ed5f64281fe6a60aa107/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
-MERGED from [com.google.android.material:material:1.12.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b4f12bc0ab93ed5f64281fe6a60aa107/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
-MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /Users/tontonmac/.gradle/caches/8.13/transforms/014741e88103ebe8b60bfbc26b6fbf3a/transformed/constraintlayout-2.2.1/AndroidManifest.xml:7:5-20
-MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /Users/tontonmac/.gradle/caches/8.13/transforms/014741e88103ebe8b60bfbc26b6fbf3a/transformed/constraintlayout-2.2.1/AndroidManifest.xml:7:5-20
-MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/10410b4728869653d7c7f94f56706690/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
-MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/10410b4728869653d7c7f94f56706690/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
-MERGED from [androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a7db0a72a405c255d070569fad31d91/transformed/core-1.16.0/AndroidManifest.xml:28:5-89
-MERGED from [androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a7db0a72a405c255d070569fad31d91/transformed/core-1.16.0/AndroidManifest.xml:28:5-89
-MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/a0dcbcdc0503f80818de1007a88f787c/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:23:5-33:19
-MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/a0dcbcdc0503f80818de1007a88f787c/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:23:5-33:19
-MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
-MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
-MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/tontonmac/.gradle/caches/8.13/transforms/44033c4d282a0c782d9951df9111bfe7/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
-MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/tontonmac/.gradle/caches/8.13/transforms/44033c4d282a0c782d9951df9111bfe7/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
-MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/tontonmac/.gradle/caches/8.13/transforms/cacc4a32dd89c968c750a663a981b182/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
-MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/tontonmac/.gradle/caches/8.13/transforms/cacc4a32dd89c968c750a663a981b182/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:10:5-65:19
+INJECTED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:10:5-65:19
+MERGED from [com.google.android.material:material:1.12.0] /Users/tontonmac/.gradle/caches/8.13/transforms/dc4a161df5f3997c8e70095aa56c62e4/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] /Users/tontonmac/.gradle/caches/8.13/transforms/dc4a161df5f3997c8e70095aa56c62e4/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /Users/tontonmac/.gradle/caches/8.13/transforms/10e854b48120157e929da49f19f383cd/transformed/constraintlayout-2.2.1/AndroidManifest.xml:7:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /Users/tontonmac/.gradle/caches/8.13/transforms/10e854b48120157e929da49f19f383cd/transformed/constraintlayout-2.2.1/AndroidManifest.xml:7:5-20
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/17e431a022a88c73ce85aa15abaabe6c/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/17e431a022a88c73ce85aa15abaabe6c/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b8a2a8627e380b233b4f33d157fdca31/transformed/core-1.16.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b8a2a8627e380b233b4f33d157fdca31/transformed/core-1.16.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/f8890526e38f7a8a31601793f476b29d/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/f8890526e38f7a8a31601793f476b29d/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/tontonmac/.gradle/caches/8.13/transforms/27b07ca29790f6a92d3498b9b8920083/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/tontonmac/.gradle/caches/8.13/transforms/27b07ca29790f6a92d3498b9b8920083/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/tontonmac/.gradle/caches/8.13/transforms/3852a969194ecd57f05fdf0b64adcbd1/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/tontonmac/.gradle/caches/8.13/transforms/3852a969194ecd57f05fdf0b64adcbd1/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
 	android:extractNativeLibs
-		INJECTED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml
+		INJECTED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml
 	android:appComponentFactory
-		ADDED from [androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a7db0a72a405c255d070569fad31d91/transformed/core-1.16.0/AndroidManifest.xml:28:18-86
+		ADDED from [androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b8a2a8627e380b233b4f33d157fdca31/transformed/core-1.16.0/AndroidManifest.xml:28:18-86
 	android:supportsRtl
-		ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:12:9-35
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:15:9-35
 	android:label
-		ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:11:9-41
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:14:9-41
 	tools:targetApi
-		ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:14:9-29
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:19:9-29
 	android:icon
-		ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:10:9-43
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:13:9-43
 	android:allowBackup
-		ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:9:9-35
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:12:9-35
 	android:theme
-		ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:13:9-49
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:16:9-49
+	android:networkSecurityConfig
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:18:9-69
+	android:usesCleartextTraffic
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:17:9-44
 	android:name
-		ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:8:9-35
-activity#com.example.redbooklite.MainActivity
-ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:16:9-24:20
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:11:9-35
+activity#com.example.redbooklite.ui.auth.LoginActivity
+ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:21:9-29:20
 	android:windowSoftInputMode
-		ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:19:13-56
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:24:13-55
 	android:exported
-		ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:18:13-36
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:23:13-36
 	android:name
-		ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:17:13-41
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:22:13-50
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:20:13-23:29
+ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:25:13-28:29
 action#android.intent.action.MAIN
-ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:21:17-69
+ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:26:17-69
 	android:name
-		ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:21:25-66
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:26:25-66
 category#android.intent.category.LAUNCHER
-ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:22:17-77
+ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:27:17-77
 	android:name
-		ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:22:27-74
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:27:27-74
+activity#com.example.redbooklite.MainActivity
+ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:31:9-34:59
+	android:windowSoftInputMode
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:34:13-56
+	android:exported
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:33:13-36
+	android:name
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:32:13-41
 activity#com.example.redbooklite.ui.detail.DetailActivity
-ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:26:9-29:59
+ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:36:9-39:59
 	android:windowSoftInputMode
-		ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:29:13-56
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:39:13-56
 	android:exported
-		ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:28:13-37
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:38:13-37
 	android:name
-		ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:27:13-53
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:37:13-53
 activity#com.example.redbooklite.ui.publish.PublishActivity
-ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:31:9-34:58
+ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:41:9-44:58
 	android:windowSoftInputMode
-		ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:34:13-55
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:44:13-55
 	android:exported
-		ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:33:13-37
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:43:13-37
 	android:name
-		ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:32:13-55
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:42:13-55
+activity#com.example.redbooklite.ui.author.AuthorProfileActivity
+ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:46:9-49:59
+	android:windowSoftInputMode
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:49:13-56
+	android:exported
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:48:13-37
+	android:name
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:47:13-60
+activity#com.example.redbooklite.ui.search.SearchActivity
+ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:51:9-54:58
+	android:windowSoftInputMode
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:54:13-55
+	android:exported
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:53:13-37
+	android:name
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:52:13-53
 meta-data#android.support.FILE_PROVIDER_PATHS
-ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:41:13-43:54
+ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:61:13-63:54
 	android:resource
-		ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:43:17-51
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:63:17-51
 	android:name
-		ADDED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:42:17-67
+		ADDED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:62:17-67
 uses-sdk
-INJECTED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
-INJECTED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml
-INJECTED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml
-MERGED from [androidx.databinding:viewbinding:8.12.3] /Users/tontonmac/.gradle/caches/8.13/transforms/2569b3cb6725c3c5e679f894a9b2a1aa/transformed/viewbinding-8.12.3/AndroidManifest.xml:5:5-44
-MERGED from [androidx.databinding:viewbinding:8.12.3] /Users/tontonmac/.gradle/caches/8.13/transforms/2569b3cb6725c3c5e679f894a9b2a1aa/transformed/viewbinding-8.12.3/AndroidManifest.xml:5:5-44
-MERGED from [com.google.android.material:material:1.12.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b4f12bc0ab93ed5f64281fe6a60aa107/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
-MERGED from [com.google.android.material:material:1.12.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b4f12bc0ab93ed5f64281fe6a60aa107/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /Users/tontonmac/.gradle/caches/8.13/transforms/014741e88103ebe8b60bfbc26b6fbf3a/transformed/constraintlayout-2.2.1/AndroidManifest.xml:5:5-44
-MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /Users/tontonmac/.gradle/caches/8.13/transforms/014741e88103ebe8b60bfbc26b6fbf3a/transformed/constraintlayout-2.2.1/AndroidManifest.xml:5:5-44
-MERGED from [io.coil-kt:coil:2.7.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b7b919b5b9fc461212762cdf61207d5a/transformed/coil-2.7.0/AndroidManifest.xml:5:5-44
-MERGED from [io.coil-kt:coil:2.7.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b7b919b5b9fc461212762cdf61207d5a/transformed/coil-2.7.0/AndroidManifest.xml:5:5-44
-MERGED from [io.coil-kt:coil-base:2.7.0] /Users/tontonmac/.gradle/caches/8.13/transforms/9665273f9c7ca4701dad504d015815fc/transformed/coil-base-2.7.0/AndroidManifest.xml:5:5-44
-MERGED from [io.coil-kt:coil-base:2.7.0] /Users/tontonmac/.gradle/caches/8.13/transforms/9665273f9c7ca4701dad504d015815fc/transformed/coil-base-2.7.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.appcompat:appcompat-resources:1.7.1] /Users/tontonmac/.gradle/caches/8.13/transforms/d5f37cf5c11c1eac51d92f8a95b57d1c/transformed/appcompat-resources-1.7.1/AndroidManifest.xml:5:5-44
-MERGED from [androidx.appcompat:appcompat-resources:1.7.1] /Users/tontonmac/.gradle/caches/8.13/transforms/d5f37cf5c11c1eac51d92f8a95b57d1c/transformed/appcompat-resources-1.7.1/AndroidManifest.xml:5:5-44
-MERGED from [androidx.appcompat:appcompat:1.7.1] /Users/tontonmac/.gradle/caches/8.13/transforms/42097f7fe160032aabbd217263855502/transformed/appcompat-1.7.1/AndroidManifest.xml:5:5-44
-MERGED from [androidx.appcompat:appcompat:1.7.1] /Users/tontonmac/.gradle/caches/8.13/transforms/42097f7fe160032aabbd217263855502/transformed/appcompat-1.7.1/AndroidManifest.xml:5:5-44
-MERGED from [androidx.fragment:fragment-ktx:1.8.5] /Users/tontonmac/.gradle/caches/8.13/transforms/4008b8831e1ebe5af45279e9857bbe59/transformed/fragment-ktx-1.8.5/AndroidManifest.xml:5:5-44
-MERGED from [androidx.fragment:fragment-ktx:1.8.5] /Users/tontonmac/.gradle/caches/8.13/transforms/4008b8831e1ebe5af45279e9857bbe59/transformed/fragment-ktx-1.8.5/AndroidManifest.xml:5:5-44
-MERGED from [androidx.recyclerview:recyclerview:1.3.2] /Users/tontonmac/.gradle/caches/8.13/transforms/33f9de1db294280faa049dd450fbdb4d/transformed/recyclerview-1.3.2/AndroidManifest.xml:20:5-44
-MERGED from [androidx.recyclerview:recyclerview:1.3.2] /Users/tontonmac/.gradle/caches/8.13/transforms/33f9de1db294280faa049dd450fbdb4d/transformed/recyclerview-1.3.2/AndroidManifest.xml:20:5-44
-MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/tontonmac/.gradle/caches/8.13/transforms/ca8b17f82013a69b1c02153fe708feda/transformed/viewpager2-1.1.0-beta02/AndroidManifest.xml:5:5-44
-MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/tontonmac/.gradle/caches/8.13/transforms/ca8b17f82013a69b1c02153fe708feda/transformed/viewpager2-1.1.0-beta02/AndroidManifest.xml:5:5-44
-MERGED from [androidx.fragment:fragment:1.8.5] /Users/tontonmac/.gradle/caches/8.13/transforms/7fe99a274046c6d64f9570578170756d/transformed/fragment-1.8.5/AndroidManifest.xml:5:5-44
-MERGED from [androidx.fragment:fragment:1.8.5] /Users/tontonmac/.gradle/caches/8.13/transforms/7fe99a274046c6d64f9570578170756d/transformed/fragment-1.8.5/AndroidManifest.xml:5:5-44
-MERGED from [androidx.activity:activity-ktx:1.10.1] /Users/tontonmac/.gradle/caches/8.13/transforms/5539a36dda6d5b6293cb890bd817dde2/transformed/activity-ktx-1.10.1/AndroidManifest.xml:5:5-44
-MERGED from [androidx.activity:activity-ktx:1.10.1] /Users/tontonmac/.gradle/caches/8.13/transforms/5539a36dda6d5b6293cb890bd817dde2/transformed/activity-ktx-1.10.1/AndroidManifest.xml:5:5-44
-MERGED from [androidx.activity:activity:1.10.1] /Users/tontonmac/.gradle/caches/8.13/transforms/ed4dea482624f2796593655c230baf22/transformed/activity-1.10.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.activity:activity:1.10.1] /Users/tontonmac/.gradle/caches/8.13/transforms/ed4dea482624f2796593655c230baf22/transformed/activity-1.10.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/932f4f4464ae5056bf6af0545337b413/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/932f4f4464ae5056bf6af0545337b413/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/10410b4728869653d7c7f94f56706690/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
-MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/10410b4728869653d7c7f94f56706690/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
-MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/tontonmac/.gradle/caches/8.13/transforms/8facc311f7e10637a54691b478af352e/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/tontonmac/.gradle/caches/8.13/transforms/8facc311f7e10637a54691b478af352e/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/tontonmac/.gradle/caches/8.13/transforms/df8af4ec1aa15f110e511f702c32919d/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/tontonmac/.gradle/caches/8.13/transforms/df8af4ec1aa15f110e511f702c32919d/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.transition:transition:1.5.0] /Users/tontonmac/.gradle/caches/8.13/transforms/0dad8a661e00f147cd40a489ddeb418a/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.transition:transition:1.5.0] /Users/tontonmac/.gradle/caches/8.13/transforms/0dad8a661e00f147cd40a489ddeb418a/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/3a717e928c3f7db3725c4df715bdbf1f/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/3a717e928c3f7db3725c4df715bdbf1f/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/tontonmac/.gradle/caches/8.13/transforms/d53cba89a620a40b6e645fa590ad9629/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/tontonmac/.gradle/caches/8.13/transforms/d53cba89a620a40b6e645fa590ad9629/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/tontonmac/.gradle/caches/8.13/transforms/fdcbefaecda4935f2fb3d813a0351689/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/tontonmac/.gradle/caches/8.13/transforms/fdcbefaecda4935f2fb3d813a0351689/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/e72e2a74bb01079dad6ad3108e8439f3/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/e72e2a74bb01079dad6ad3108e8439f3/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.customview:customview:1.1.0] /Users/tontonmac/.gradle/caches/8.13/transforms/7b469c618db9281b3a37da5e9c8c3b99/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.customview:customview:1.1.0] /Users/tontonmac/.gradle/caches/8.13/transforms/7b469c618db9281b3a37da5e9c8c3b99/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/13e2d2729870fad5512f8052ebddc07e/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/13e2d2729870fad5512f8052ebddc07e/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.loader:loader:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/bf72a392d4f0c002132bf8c46d5affde/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.loader:loader:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/bf72a392d4f0c002132bf8c46d5affde/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a7db0a72a405c255d070569fad31d91/transformed/core-1.16.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a7db0a72a405c255d070569fad31d91/transformed/core-1.16.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/tontonmac/.gradle/caches/8.13/transforms/d2db0f239ab0226e539fd771df6f52f5/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/tontonmac/.gradle/caches/8.13/transforms/d2db0f239ab0226e539fd771df6f52f5/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/tontonmac/.gradle/caches/8.13/transforms/f1d9d1cd563c1054036ecdaa569319f3/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/tontonmac/.gradle/caches/8.13/transforms/f1d9d1cd563c1054036ecdaa569319f3/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/de7102fbced3e3a4ea023c7a5a09e543/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/de7102fbced3e3a4ea023c7a5a09e543/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/77248fe3cbaa71678b733a2e6ee98124/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/77248fe3cbaa71678b733a2e6ee98124/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/b5313e2bc097c4f6ea824c45657918c7/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:4:5-43
-MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/b5313e2bc097c4f6ea824c45657918c7/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:4:5-43
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/6483911c8d67f023dfbfe53e546f2d25/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/6483911c8d67f023dfbfe53e546f2d25/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/a0dcbcdc0503f80818de1007a88f787c/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:21:5-44
-MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/a0dcbcdc0503f80818de1007a88f787c/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:21:5-44
-MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/e8be02f40788ddc10b988ea97d3187ca/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/e8be02f40788ddc10b988ea97d3187ca/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/d95f2624fdd6d1c6c63181d58b4774b7/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:5:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/d95f2624fdd6d1c6c63181d58b4774b7/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:5:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/7f577c0aa5be7c2289e38567d7a38d30/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/7f577c0aa5be7c2289e38567d7a38d30/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/8bfd8b11d1a448ac89160f0b093c6a71/transformed/lifecycle-livedata-ktx-2.8.7/AndroidManifest.xml:5:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/8bfd8b11d1a448ac89160f0b093c6a71/transformed/lifecycle-livedata-ktx-2.8.7/AndroidManifest.xml:5:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/e04192436b0a02005e2989c1b66d0aae/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:5:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/e04192436b0a02005e2989c1b66d0aae/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:5:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/59a6d8283b350e915680b95c37ad2f70/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/59a6d8283b350e915680b95c37ad2f70/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:20:5-44
-MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/c05a4676241c587f502f58404c970019/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
-MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/c05a4676241c587f502f58404c970019/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
-MERGED from [androidx.core:core-ktx:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/bc7fa3c5601443b10dae23b2a8979454/transformed/core-ktx-1.16.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.core:core-ktx:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/bc7fa3c5601443b10dae23b2a8979454/transformed/core-ktx-1.16.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.core:core-viewtree:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ef4b113633704869558acec9cc0441bf/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.core:core-viewtree:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ef4b113633704869558acec9cc0441bf/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/02542ede569e78a470ca00df6944885f/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/02542ede569e78a470ca00df6944885f/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.cardview:cardview:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/0e09f3f4eb20c84e3f89722003f89d2e/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.cardview:cardview:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/0e09f3f4eb20c84e3f89722003f89d2e/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
-MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
-MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/tontonmac/.gradle/caches/8.13/transforms/44033c4d282a0c782d9951df9111bfe7/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
-MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/tontonmac/.gradle/caches/8.13/transforms/44033c4d282a0c782d9951df9111bfe7/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
-MERGED from [androidx.tracing:tracing:1.2.0] /Users/tontonmac/.gradle/caches/8.13/transforms/1f13493252bdd608b6ee783b87391b26/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.tracing:tracing:1.2.0] /Users/tontonmac/.gradle/caches/8.13/transforms/1f13493252bdd608b6ee783b87391b26/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b47e82d4df701c789b9e3666f31046ab/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b47e82d4df701c789b9e3666f31046ab/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/tontonmac/.gradle/caches/8.13/transforms/cacc4a32dd89c968c750a663a981b182/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/tontonmac/.gradle/caches/8.13/transforms/cacc4a32dd89c968c750a663a981b182/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/tontonmac/.gradle/caches/8.13/transforms/439685e9f0ca8db1dc173ab44577efd4/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/tontonmac/.gradle/caches/8.13/transforms/439685e9f0ca8db1dc173ab44577efd4/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/tontonmac/.gradle/caches/8.13/transforms/ae3eafe0320b6411fcf934277faaf160/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/tontonmac/.gradle/caches/8.13/transforms/ae3eafe0320b6411fcf934277faaf160/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/eb6186f057a71c2d941e8fb31b3bf173/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/eb6186f057a71c2d941e8fb31b3bf173/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/804bf51e18b03a789a66a453b53477ff/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/804bf51e18b03a789a66a453b53477ff/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.print:print:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/e93c4e0aef180ce4ed1096017ced2cbb/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.print:print:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/e93c4e0aef180ce4ed1096017ced2cbb/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/tontonmac/.gradle/caches/8.13/transforms/a2d00e3dd57fe29fc6faefa28f4d5ca5/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
-MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/tontonmac/.gradle/caches/8.13/transforms/a2d00e3dd57fe29fc6faefa28f4d5ca5/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+INJECTED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml
+INJECTED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:8.12.3] /Users/tontonmac/.gradle/caches/8.13/transforms/a80b98a38956537490c83f10cee7bfd3/transformed/viewbinding-8.12.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.12.3] /Users/tontonmac/.gradle/caches/8.13/transforms/a80b98a38956537490c83f10cee7bfd3/transformed/viewbinding-8.12.3/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.material:material:1.12.0] /Users/tontonmac/.gradle/caches/8.13/transforms/dc4a161df5f3997c8e70095aa56c62e4/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] /Users/tontonmac/.gradle/caches/8.13/transforms/dc4a161df5f3997c8e70095aa56c62e4/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /Users/tontonmac/.gradle/caches/8.13/transforms/10e854b48120157e929da49f19f383cd/transformed/constraintlayout-2.2.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /Users/tontonmac/.gradle/caches/8.13/transforms/10e854b48120157e929da49f19f383cd/transformed/constraintlayout-2.2.1/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.7.0] /Users/tontonmac/.gradle/caches/8.13/transforms/eaa2e1093419d3f7a4ed15b1c022893c/transformed/coil-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.7.0] /Users/tontonmac/.gradle/caches/8.13/transforms/eaa2e1093419d3f7a4ed15b1c022893c/transformed/coil-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.7.0] /Users/tontonmac/.gradle/caches/8.13/transforms/cef43bb2b6f04afaf0d740c7e7ac3154/transformed/coil-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.7.0] /Users/tontonmac/.gradle/caches/8.13/transforms/cef43bb2b6f04afaf0d740c7e7ac3154/transformed/coil-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] /Users/tontonmac/.gradle/caches/8.13/transforms/c306229ba57b5778f246f732397745a7/transformed/appcompat-resources-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] /Users/tontonmac/.gradle/caches/8.13/transforms/c306229ba57b5778f246f732397745a7/transformed/appcompat-resources-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.1] /Users/tontonmac/.gradle/caches/8.13/transforms/89b6823c97ee42787b8e92371b12ec3d/transformed/appcompat-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.1] /Users/tontonmac/.gradle/caches/8.13/transforms/89b6823c97ee42787b8e92371b12ec3d/transformed/appcompat-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.8.5] /Users/tontonmac/.gradle/caches/8.13/transforms/978eb4f6642047f6564ecff603658650/transformed/fragment-ktx-1.8.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.8.5] /Users/tontonmac/.gradle/caches/8.13/transforms/978eb4f6642047f6564ecff603658650/transformed/fragment-ktx-1.8.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] /Users/tontonmac/.gradle/caches/8.13/transforms/a9d49d350294da98e65fe128cd9fc457/transformed/recyclerview-1.3.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] /Users/tontonmac/.gradle/caches/8.13/transforms/a9d49d350294da98e65fe128cd9fc457/transformed/recyclerview-1.3.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/tontonmac/.gradle/caches/8.13/transforms/adb15f396bc53a800b7e9d6eac2f6564/transformed/viewpager2-1.1.0-beta02/AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/tontonmac/.gradle/caches/8.13/transforms/adb15f396bc53a800b7e9d6eac2f6564/transformed/viewpager2-1.1.0-beta02/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.8.5] /Users/tontonmac/.gradle/caches/8.13/transforms/c6f6dba560ae401b105ee8ff0663365a/transformed/fragment-1.8.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.8.5] /Users/tontonmac/.gradle/caches/8.13/transforms/c6f6dba560ae401b105ee8ff0663365a/transformed/fragment-1.8.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.10.1] /Users/tontonmac/.gradle/caches/8.13/transforms/9597b51ea761484543e400415ec2eb7a/transformed/activity-ktx-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.10.1] /Users/tontonmac/.gradle/caches/8.13/transforms/9597b51ea761484543e400415ec2eb7a/transformed/activity-ktx-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.10.1] /Users/tontonmac/.gradle/caches/8.13/transforms/63ef6a65a6c4ef59673d99a2fe9cb3f8/transformed/activity-1.10.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.10.1] /Users/tontonmac/.gradle/caches/8.13/transforms/63ef6a65a6c4ef59673d99a2fe9cb3f8/transformed/activity-1.10.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] /Users/tontonmac/.gradle/caches/8.13/transforms/4b393df65cf7538566db301560a98457/transformed/swiperefreshlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] /Users/tontonmac/.gradle/caches/8.13/transforms/4b393df65cf7538566db301560a98457/transformed/swiperefreshlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/cd0a66574491429bc9f671f65920f62e/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/cd0a66574491429bc9f671f65920f62e/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/17e431a022a88c73ce85aa15abaabe6c/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/17e431a022a88c73ce85aa15abaabe6c/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/tontonmac/.gradle/caches/8.13/transforms/193065aba994fd9e2340ca3479c4dbaf/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/tontonmac/.gradle/caches/8.13/transforms/193065aba994fd9e2340ca3479c4dbaf/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/tontonmac/.gradle/caches/8.13/transforms/a013a7b5a25eb5e58c88c8778d918f69/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/tontonmac/.gradle/caches/8.13/transforms/a013a7b5a25eb5e58c88c8778d918f69/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.5.0] /Users/tontonmac/.gradle/caches/8.13/transforms/0892268cdef8309b5f1ff059ec88c5c5/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] /Users/tontonmac/.gradle/caches/8.13/transforms/0892268cdef8309b5f1ff059ec88c5c5/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/706ec4806d8460549a08c2dad35ae116/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/706ec4806d8460549a08c2dad35ae116/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/tontonmac/.gradle/caches/8.13/transforms/16a1a51b9473767761ec9919c593337c/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/tontonmac/.gradle/caches/8.13/transforms/16a1a51b9473767761ec9919c593337c/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/tontonmac/.gradle/caches/8.13/transforms/2c7669795460cf756ec00e518de32747/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/tontonmac/.gradle/caches/8.13/transforms/2c7669795460cf756ec00e518de32747/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ff35832117c3759585ae9b7c47f76b81/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ff35832117c3759585ae9b7c47f76b81/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] /Users/tontonmac/.gradle/caches/8.13/transforms/9d21c214c77cbe0ee121dd3cf7b6ebd7/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/tontonmac/.gradle/caches/8.13/transforms/9d21c214c77cbe0ee121dd3cf7b6ebd7/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/5fe92b27166c68c6e74f44b0b8dc6bb3/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/5fe92b27166c68c6e74f44b0b8dc6bb3/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/60a55404c2d9b60c7446853b207a0dae/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/60a55404c2d9b60c7446853b207a0dae/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b8a2a8627e380b233b4f33d157fdca31/transformed/core-1.16.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b8a2a8627e380b233b4f33d157fdca31/transformed/core-1.16.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/tontonmac/.gradle/caches/8.13/transforms/cd16a7ee54a028ca5d2ffdf576064a75/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/tontonmac/.gradle/caches/8.13/transforms/cd16a7ee54a028ca5d2ffdf576064a75/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/tontonmac/.gradle/caches/8.13/transforms/699040a052bbcfbc4e368069567c888a/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/tontonmac/.gradle/caches/8.13/transforms/699040a052bbcfbc4e368069567c888a/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/4f958c9feec95d3eacdbecad5ccfb141/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/4f958c9feec95d3eacdbecad5ccfb141/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/1b40ec364565b009f47cd280cd93c521/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/1b40ec364565b009f47cd280cd93c521/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/e15ada0aa5a2ae4987305891287c259d/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/e15ada0aa5a2ae4987305891287c259d/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/3b4f3ff3c99be826db2fdcd9f279aa32/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/3b4f3ff3c99be826db2fdcd9f279aa32/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/f8890526e38f7a8a31601793f476b29d/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/f8890526e38f7a8a31601793f476b29d/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/116670dbc6cac3fdbbe3dc250b347c78/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/116670dbc6cac3fdbbe3dc250b347c78/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/1ec41374bcc9c908f10e6d74533a6102/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/1ec41374bcc9c908f10e6d74533a6102/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/220c6008ee87d5b51bd7c9df564631dd/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/220c6008ee87d5b51bd7c9df564631dd/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/11224c3e64822ad37ce0a12b9c068df8/transformed/lifecycle-livedata-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/11224c3e64822ad37ce0a12b9c068df8/transformed/lifecycle-livedata-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/ed1ff7c51c2d73da6008896fa14878f0/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/ed1ff7c51c2d73da6008896fa14878f0/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/e901f042fafd64c60833e735de33a655/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/e901f042fafd64c60833e735de33a655/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/fb468525a04c047d5477183f0a624cee/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/fb468525a04c047d5477183f0a624cee/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/abc33a47ae52caa1ee255eb5ea5d2087/transformed/core-ktx-1.16.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/abc33a47ae52caa1ee255eb5ea5d2087/transformed/core-ktx-1.16.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/83dc20760df6fdc8d1c35fe0feb23f04/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/83dc20760df6fdc8d1c35fe0feb23f04/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/3940bdce2ed97d3590a9ef7ed6c0b5a5/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/3940bdce2ed97d3590a9ef7ed6c0b5a5/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/0a45b40052c2200aaae1963d3126de6e/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/0a45b40052c2200aaae1963d3126de6e/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/32f528eae9d23cf4993f8909e443f19f/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/32f528eae9d23cf4993f8909e443f19f/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/tontonmac/.gradle/caches/8.13/transforms/27b07ca29790f6a92d3498b9b8920083/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/tontonmac/.gradle/caches/8.13/transforms/27b07ca29790f6a92d3498b9b8920083/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ddb33b1770b4ad72de325368495789de/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ddb33b1770b4ad72de325368495789de/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/tontonmac/.gradle/caches/8.13/transforms/3852a969194ecd57f05fdf0b64adcbd1/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/tontonmac/.gradle/caches/8.13/transforms/3852a969194ecd57f05fdf0b64adcbd1/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/tontonmac/.gradle/caches/8.13/transforms/78a640c8555c8b39c7e6c6b50434eb48/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/tontonmac/.gradle/caches/8.13/transforms/78a640c8555c8b39c7e6c6b50434eb48/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/tontonmac/.gradle/caches/8.13/transforms/8f21b1a99fa981cb69a4c2a9154c41f5/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/tontonmac/.gradle/caches/8.13/transforms/8f21b1a99fa981cb69a4c2a9154c41f5/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/4e19c0f546db553b355603a4a1913d77/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/4e19c0f546db553b355603a4a1913d77/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/dc73a5d4b77d7bb767ae6711dfdf1fae/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/dc73a5d4b77d7bb767ae6711dfdf1fae/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b1cfc7d4006a40c4ac34cfc7e5d77818/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b1cfc7d4006a40c4ac34cfc7e5d77818/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/tontonmac/.gradle/caches/8.13/transforms/c5a8c7a404b8148eae9f86ec1ca39b70/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/tontonmac/.gradle/caches/8.13/transforms/c5a8c7a404b8148eae9f86ec1ca39b70/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
 	android:targetSdkVersion
-		INJECTED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml
+		INJECTED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml
 	android:minSdkVersion
-		INJECTED from /Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml
+		INJECTED from /Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml
 provider#androidx.startup.InitializationProvider
-ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/10410b4728869653d7c7f94f56706690/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
-MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/a0dcbcdc0503f80818de1007a88f787c/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:24:9-32:20
-MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/a0dcbcdc0503f80818de1007a88f787c/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:24:9-32:20
-MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
-MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
-MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/tontonmac/.gradle/caches/8.13/transforms/44033c4d282a0c782d9951df9111bfe7/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
-MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/tontonmac/.gradle/caches/8.13/transforms/44033c4d282a0c782d9951df9111bfe7/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/17e431a022a88c73ce85aa15abaabe6c/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/f8890526e38f7a8a31601793f476b29d/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/f8890526e38f7a8a31601793f476b29d/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/tontonmac/.gradle/caches/8.13/transforms/27b07ca29790f6a92d3498b9b8920083/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/tontonmac/.gradle/caches/8.13/transforms/27b07ca29790f6a92d3498b9b8920083/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
 	tools:node
-		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/10410b4728869653d7c7f94f56706690/transformed/emoji2-1.3.0/AndroidManifest.xml:28:13-31
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/17e431a022a88c73ce85aa15abaabe6c/transformed/emoji2-1.3.0/AndroidManifest.xml:28:13-31
 	android:authorities
-		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/10410b4728869653d7c7f94f56706690/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/17e431a022a88c73ce85aa15abaabe6c/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
 	android:exported
-		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/10410b4728869653d7c7f94f56706690/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/17e431a022a88c73ce85aa15abaabe6c/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
 	android:name
-		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/10410b4728869653d7c7f94f56706690/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/17e431a022a88c73ce85aa15abaabe6c/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
 meta-data#androidx.emoji2.text.EmojiCompatInitializer
-ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/10410b4728869653d7c7f94f56706690/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/17e431a022a88c73ce85aa15abaabe6c/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
 	android:value
-		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/10410b4728869653d7c7f94f56706690/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/17e431a022a88c73ce85aa15abaabe6c/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
 	android:name
-		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/10410b4728869653d7c7f94f56706690/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/17e431a022a88c73ce85aa15abaabe6c/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
 permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
-ADDED from [androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a7db0a72a405c255d070569fad31d91/transformed/core-1.16.0/AndroidManifest.xml:22:5-24:47
+ADDED from [androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b8a2a8627e380b233b4f33d157fdca31/transformed/core-1.16.0/AndroidManifest.xml:22:5-24:47
 	android:protectionLevel
-		ADDED from [androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a7db0a72a405c255d070569fad31d91/transformed/core-1.16.0/AndroidManifest.xml:24:9-44
+		ADDED from [androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b8a2a8627e380b233b4f33d157fdca31/transformed/core-1.16.0/AndroidManifest.xml:24:9-44
 	android:name
-		ADDED from [androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a7db0a72a405c255d070569fad31d91/transformed/core-1.16.0/AndroidManifest.xml:23:9-81
+		ADDED from [androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b8a2a8627e380b233b4f33d157fdca31/transformed/core-1.16.0/AndroidManifest.xml:23:9-81
 permission#com.example.redbooklite.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
-ADDED from [androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a7db0a72a405c255d070569fad31d91/transformed/core-1.16.0/AndroidManifest.xml:22:5-24:47
+ADDED from [androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b8a2a8627e380b233b4f33d157fdca31/transformed/core-1.16.0/AndroidManifest.xml:22:5-24:47
 	android:protectionLevel
-		ADDED from [androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a7db0a72a405c255d070569fad31d91/transformed/core-1.16.0/AndroidManifest.xml:24:9-44
+		ADDED from [androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b8a2a8627e380b233b4f33d157fdca31/transformed/core-1.16.0/AndroidManifest.xml:24:9-44
 	android:name
-		ADDED from [androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a7db0a72a405c255d070569fad31d91/transformed/core-1.16.0/AndroidManifest.xml:23:9-81
+		ADDED from [androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b8a2a8627e380b233b4f33d157fdca31/transformed/core-1.16.0/AndroidManifest.xml:23:9-81
 uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
-ADDED from [androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a7db0a72a405c255d070569fad31d91/transformed/core-1.16.0/AndroidManifest.xml:26:5-97
+ADDED from [androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b8a2a8627e380b233b4f33d157fdca31/transformed/core-1.16.0/AndroidManifest.xml:26:5-97
 	android:name
-		ADDED from [androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a7db0a72a405c255d070569fad31d91/transformed/core-1.16.0/AndroidManifest.xml:26:22-94
+		ADDED from [androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b8a2a8627e380b233b4f33d157fdca31/transformed/core-1.16.0/AndroidManifest.xml:26:22-94
 uses-permission#com.example.redbooklite.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
-ADDED from [androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a7db0a72a405c255d070569fad31d91/transformed/core-1.16.0/AndroidManifest.xml:26:5-97
+ADDED from [androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b8a2a8627e380b233b4f33d157fdca31/transformed/core-1.16.0/AndroidManifest.xml:26:5-97
 	android:name
-		ADDED from [androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a7db0a72a405c255d070569fad31d91/transformed/core-1.16.0/AndroidManifest.xml:26:22-94
+		ADDED from [androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b8a2a8627e380b233b4f33d157fdca31/transformed/core-1.16.0/AndroidManifest.xml:26:22-94
 meta-data#androidx.lifecycle.ProcessLifecycleInitializer
-ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/a0dcbcdc0503f80818de1007a88f787c/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/f8890526e38f7a8a31601793f476b29d/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
 	android:value
-		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/a0dcbcdc0503f80818de1007a88f787c/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/f8890526e38f7a8a31601793f476b29d/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
 	android:name
-		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/a0dcbcdc0503f80818de1007a88f787c/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/f8890526e38f7a8a31601793f476b29d/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
 meta-data#androidx.profileinstaller.ProfileInstallerInitializer
-ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
 	android:value
-		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
 	android:name
-		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
 receiver#androidx.profileinstaller.ProfileInstallReceiver
-ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
 	android:enabled
-		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
 	android:exported
-		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
 	android:permission
-		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
 	android:directBootAware
-		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
 	android:name
-		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
 intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
-ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
 action#androidx.profileinstaller.action.INSTALL_PROFILE
-ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
 	android:name
-		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
 intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
-ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
 action#androidx.profileinstaller.action.SKIP_FILE
-ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
 	android:name
-		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
 intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
-ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
 action#androidx.profileinstaller.action.SAVE_PROFILE
-ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
 	android:name
-		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
 intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
-ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
 action#androidx.profileinstaller.action.BENCHMARK_OPERATION
-ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
 	android:name
-		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92

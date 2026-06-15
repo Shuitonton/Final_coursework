@@ -14,6 +14,10 @@
     <string name="author_avatar">作者头像</string>
     <string name="author_me">我</string>
     <string name="btn_publish">发布</string>
+    <string name="category_all">全部</string>
+    <string name="category_fashion">时尚</string>
+    <string name="category_food">美食</string>
+    <string name="category_travel">旅行</string>
     <string name="detail_title">笔记详情</string>
     <string name="developing_toast">功能正在开发中，敬请期待</string>
     <string name="empty_feed">还没有笔记，快去发布吧</string>
@@ -22,11 +26,16 @@
     <string name="hint_content">分享你的生活…</string>
     <string name="hint_title">填写标题</string>
     <string name="like_format">%1$d</string>
+    <string name="loading">加载中…</string>
+    <string name="logout">退出登录</string>
+    <string name="market_title">市集</string>
+    <string name="network_error">网络异常，已降级到本地数据</string>
     <string name="profile_title">我的笔记</string>
     <string name="publish_need_cover">请先选择封面图</string>
     <string name="publish_need_title">请填写标题</string>
     <string name="publish_success">发布成功</string>
     <string name="publish_title">发布笔记</string>
+    <string name="search_hint">搜索笔记…</string>
     <string name="select_cover">选择封面图</string>
     <string name="tab_home">首页</string>
     <string name="tab_market">市集</string>

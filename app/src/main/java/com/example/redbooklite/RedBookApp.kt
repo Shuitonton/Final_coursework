@@ -2,7 +2,9 @@ package com.example.redbooklite
 
 import android.app.Application
 import com.example.redbooklite.data.local.NoteLocalStore
+import com.example.redbooklite.data.remote.RetrofitClient
 import com.example.redbooklite.data.repository.NoteRepository
+import com.example.redbooklite.util.TokenManager
 
 class RedBookApp : Application() {
 
@@ -17,5 +19,6 @@ class RedBookApp : Application() {
     override fun onCreate() {
         super.onCreate()
         instance = this
+        RetrofitClient.setTokenProvider { TokenManager.token }
     }
 }

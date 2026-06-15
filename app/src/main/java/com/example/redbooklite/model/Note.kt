@@ -1,14 +1,17 @@
 package com.example.redbooklite.model
 
-import java.util.UUID
-
 data class Note(
-    val id: String = UUID.randomUUID().toString(),
+    val id: Long = 0,
     val title: String = "",
-    val body: String = "",
-    val coverUri: String = "",
-    val author: String = "",
-    val isMine: Boolean = false,
+    val content: String = "",
+    val coverUrl: String = "",
+    val coverAspectRatio: Float = 0.75f,
+    val category: String = "travel",
+    val authorId: Long = 0,
+    val authorName: String = "",
+    val authorAvatar: String = "",
     var likeCount: Int = 0,
-    val timestamp: Long = System.currentTimeMillis()
+    var isLiked: Boolean = false,
+    val createdAt: Long = System.currentTimeMillis(),
+    val isMine: Boolean = false  // derived: authorId == currentUserId
 )

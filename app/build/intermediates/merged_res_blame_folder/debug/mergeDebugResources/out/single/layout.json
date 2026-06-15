@@ -1,30 +1,50 @@
 [
     {
-        "merged": "com.example.redbooklite.app-mergeDebugResources-41:/layout/layout_bottom_nav.xml",
-        "source": "com.example.redbooklite.app-main-44:/layout/layout_bottom_nav.xml"
+        "merged": "/Users/tontonmac/.gradle/daemon/8.13/com.example.redbooklite.app-mergeDebugResources-42:/layout/fragment_profile.xml",
+        "source": "/Users/tontonmac/.gradle/daemon/8.13/com.example.redbooklite.app-main-45:/layout/fragment_profile.xml"
     },
     {
-        "merged": "com.example.redbooklite.app-mergeDebugResources-41:/layout/fragment_feed.xml",
-        "source": "com.example.redbooklite.app-main-44:/layout/fragment_feed.xml"
+        "merged": "/Users/tontonmac/.gradle/daemon/8.13/com.example.redbooklite.app-mergeDebugResources-42:/layout/layout_bottom_nav.xml",
+        "source": "/Users/tontonmac/.gradle/daemon/8.13/com.example.redbooklite.app-main-45:/layout/layout_bottom_nav.xml"
     },
     {
-        "merged": "com.example.redbooklite.app-mergeDebugResources-41:/layout/activity_detail.xml",
-        "source": "com.example.redbooklite.app-main-44:/layout/activity_detail.xml"
+        "merged": "com.example.redbooklite.app-mergeDebugResources-42:/layout/fragment_profile.xml",
+        "source": "com.example.redbooklite.app-main-45:/layout/fragment_profile.xml"
     },
     {
-        "merged": "com.example.redbooklite.app-mergeDebugResources-41:/layout/item_note.xml",
-        "source": "com.example.redbooklite.app-main-44:/layout/item_note.xml"
+        "merged": "/Users/tontonmac/.gradle/daemon/8.13/com.example.redbooklite.app-mergeDebugResources-42:/layout/activity_search.xml",
+        "source": "/Users/tontonmac/.gradle/daemon/8.13/com.example.redbooklite.app-main-45:/layout/activity_search.xml"
     },
     {
-        "merged": "com.example.redbooklite.app-mergeDebugResources-41:/layout/activity_main.xml",
-        "source": "com.example.redbooklite.app-main-44:/layout/activity_main.xml"
+        "merged": "/Users/tontonmac/.gradle/daemon/8.13/com.example.redbooklite.app-mergeDebugResources-42:/layout/activity_detail.xml",
+        "source": "/Users/tontonmac/.gradle/daemon/8.13/com.example.redbooklite.app-main-45:/layout/activity_detail.xml"
     },
     {
-        "merged": "com.example.redbooklite.app-mergeDebugResources-41:/layout/activity_publish.xml",
-        "source": "com.example.redbooklite.app-main-44:/layout/activity_publish.xml"
+        "merged": "/Users/tontonmac/.gradle/daemon/8.13/com.example.redbooklite.app-mergeDebugResources-42:/layout/activity_author_profile.xml",
+        "source": "/Users/tontonmac/.gradle/daemon/8.13/com.example.redbooklite.app-main-45:/layout/activity_author_profile.xml"
     },
     {
-        "merged": "com.example.redbooklite.app-mergeDebugResources-41:/layout/fragment_profile.xml",
-        "source": "com.example.redbooklite.app-main-44:/layout/fragment_profile.xml"
+        "merged": "/Users/tontonmac/.gradle/daemon/8.13/com.example.redbooklite.app-mergeDebugResources-42:/layout/item_note.xml",
+        "source": "/Users/tontonmac/.gradle/daemon/8.13/com.example.redbooklite.app-main-45:/layout/item_note.xml"
+    },
+    {
+        "merged": "/Users/tontonmac/.gradle/daemon/8.13/com.example.redbooklite.app-mergeDebugResources-42:/layout/fragment_market.xml",
+        "source": "/Users/tontonmac/.gradle/daemon/8.13/com.example.redbooklite.app-main-45:/layout/fragment_market.xml"
+    },
+    {
+        "merged": "/Users/tontonmac/.gradle/daemon/8.13/com.example.redbooklite.app-mergeDebugResources-42:/layout/fragment_feed.xml",
+        "source": "/Users/tontonmac/.gradle/daemon/8.13/com.example.redbooklite.app-main-45:/layout/fragment_feed.xml"
+    },
+    {
+        "merged": "/Users/tontonmac/.gradle/daemon/8.13/com.example.redbooklite.app-mergeDebugResources-42:/layout/activity_login.xml",
+        "source": "/Users/tontonmac/.gradle/daemon/8.13/com.example.redbooklite.app-main-45:/layout/activity_login.xml"
+    },
+    {
+        "merged": "/Users/tontonmac/.gradle/daemon/8.13/com.example.redbooklite.app-mergeDebugResources-42:/layout/activity_publish.xml",
+        "source": "/Users/tontonmac/.gradle/daemon/8.13/com.example.redbooklite.app-main-45:/layout/activity_publish.xml"
+    },
+    {
+        "merged": "/Users/tontonmac/.gradle/daemon/8.13/com.example.redbooklite.app-mergeDebugResources-42:/layout/activity_main.xml",
+        "source": "/Users/tontonmac/.gradle/daemon/8.13/com.example.redbooklite.app-main-45:/layout/activity_main.xml"
     }
 ]

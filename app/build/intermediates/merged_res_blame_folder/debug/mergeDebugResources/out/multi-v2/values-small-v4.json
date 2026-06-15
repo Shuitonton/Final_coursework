@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.redbooklite.app-mergeDebugResources-40:/values-small-v4/values-small-v4.xml",
+            "outputFile": "com.example.redbooklite.app-mergeDebugResources-41:/values-small-v4/values-small-v4.xml",
             "map": [
                 {
-                    "source": "/Users/tontonmac/.gradle/caches/8.13/transforms/b4f12bc0ab93ed5f64281fe6a60aa107/transformed/material-1.12.0/res/values-small-v4/values-small-v4.xml",
+                    "source": "/Users/tontonmac/.gradle/caches/8.13/transforms/dc4a161df5f3997c8e70095aa56c62e4/transformed/material-1.12.0/res/values-small-v4/values-small-v4.xml",
                     "from": {
                         "startLines": "2,3,4,5",
                         "startColumns": "4,4,4,4",

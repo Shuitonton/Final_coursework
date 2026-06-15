@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.redbooklite.app-mergeDebugResources-40:/values-en-rAU/values-en-rAU.xml",
+            "outputFile": "com.example.redbooklite.app-mergeDebugResources-41:/values-en-rAU/values-en-rAU.xml",
             "map": [
                 {
-                    "source": "/Users/tontonmac/.gradle/caches/8.13/transforms/6a7db0a72a405c255d070569fad31d91/transformed/core-1.16.0/res/values-en-rAU/values-en-rAU.xml",
+                    "source": "/Users/tontonmac/.gradle/caches/8.13/transforms/b8a2a8627e380b233b4f33d157fdca31/transformed/core-1.16.0/res/values-en-rAU/values-en-rAU.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9",
                         "startColumns": "4,4,4,4,4,4,4,4",
@@ -21,7 +21,7 @@
                     }
                 },
                 {
-                    "source": "/Users/tontonmac/.gradle/caches/8.13/transforms/42097f7fe160032aabbd217263855502/transformed/appcompat-1.7.1/res/values-en-rAU/values-en-rAU.xml",
+                    "source": "/Users/tontonmac/.gradle/caches/8.13/transforms/89b6823c97ee42787b8e92371b12ec3d/transformed/appcompat-1.7.1/res/values-en-rAU/values-en-rAU.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",

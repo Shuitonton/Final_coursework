@@ -27,28 +27,27 @@ class NoteAdapter(
     inner class ViewHolder(private val binding: ItemNoteBinding) : RecyclerView.ViewHolder(binding.root) {
 
         fun bind(note: Note) {
-            binding.ivCover.load(note.coverUri) {
+            binding.ivCover.load(note.coverUrl) {
                 crossfade(true)
                 placeholder(R.color.divider_light)
-                error(R.color.divider_light)
             }
             binding.tvTitle.text = note.title
-            binding.tvAuthor.text = note.author.ifEmpty { "匿名" }
+            binding.tvAuthor.text = note.authorName.ifEmpty { "匿名" }
             binding.tvLikeCount.text = note.likeCount.toString()
 
-            // Update like icon based on like count
+            if (note.authorAvatar.isNotEmpty()) {
+                binding.ivAuthorAvatar.load(note.authorAvatar) {
+                    crossfade(true)
+                    placeholder(R.drawable.ic_launcher_foreground)
+                }
+            }
+
             binding.ivLike.setImageResource(
-                if (note.likeCount > 0) R.drawable.ic_like_filled
-                else R.drawable.ic_like
+                if (note.isLiked) R.drawable.ic_like_filled else R.drawable.ic_like
             )
 
-            binding.root.setOnClickListener {
-                onItemClick(note)
-            }
-
-            binding.ivLike.setOnClickListener {
-                onLikeClick(note)
-            }
+            binding.root.setOnClickListener { onItemClick(note) }
+            binding.ivLike.setOnClickListener { onLikeClick(note) }
         }
     }
 

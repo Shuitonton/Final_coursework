@@ -9,156 +9,193 @@
 9        android:targetSdkVersion="36" />
 10
 11    <uses-permission android:name="android.permission.INTERNET" />
-11-->/Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:5:5-67
-11-->/Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:5:22-64
-12
-13    <permission
-13-->[androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a7db0a72a405c255d070569fad31d91/transformed/core-1.16.0/AndroidManifest.xml:22:5-24:47
-14        android:name="com.example.redbooklite.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-14-->[androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a7db0a72a405c255d070569fad31d91/transformed/core-1.16.0/AndroidManifest.xml:23:9-81
-15        android:protectionLevel="signature" />
-15-->[androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a7db0a72a405c255d070569fad31d91/transformed/core-1.16.0/AndroidManifest.xml:24:9-44
+11-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:5:5-67
+11-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:5:22-64
+12    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+12-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:6:5-76
+12-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:6:22-73
+13    <uses-permission
+13-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:7:5-8:38
+14        android:name="android.permission.READ_EXTERNAL_STORAGE"
+14-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:7:22-77
+15        android:maxSdkVersion="32" />
+15-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:8:9-35
 16
-17    <uses-permission android:name="com.example.redbooklite.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
-17-->[androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a7db0a72a405c255d070569fad31d91/transformed/core-1.16.0/AndroidManifest.xml:26:5-97
-17-->[androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a7db0a72a405c255d070569fad31d91/transformed/core-1.16.0/AndroidManifest.xml:26:22-94
-18
-19    <application
-19-->/Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:7:5-45:19
-20        android:name="com.example.redbooklite.RedBookApp"
-20-->/Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:8:9-35
-21        android:allowBackup="true"
-21-->/Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:9:9-35
-22        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
-22-->[androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a7db0a72a405c255d070569fad31d91/transformed/core-1.16.0/AndroidManifest.xml:28:18-86
-23        android:debuggable="true"
-24        android:extractNativeLibs="false"
-25        android:icon="@mipmap/ic_launcher"
-25-->/Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:10:9-43
-26        android:label="@string/app_name"
-26-->/Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:11:9-41
-27        android:supportsRtl="true"
-27-->/Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:12:9-35
-28        android:testOnly="true"
-29        android:theme="@style/Theme.RedBookLite" >
-29-->/Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:13:9-49
-30        <activity
-30-->/Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:16:9-24:20
-31            android:name="com.example.redbooklite.MainActivity"
-31-->/Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:17:13-41
-32            android:exported="true"
-32-->/Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:18:13-36
-33            android:windowSoftInputMode="adjustNothing" >
-33-->/Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:19:13-56
-34            <intent-filter>
-34-->/Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:20:13-23:29
-35                <action android:name="android.intent.action.MAIN" />
-35-->/Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:21:17-69
-35-->/Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:21:25-66
-36
-37                <category android:name="android.intent.category.LAUNCHER" />
-37-->/Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:22:17-77
-37-->/Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:22:27-74
-38            </intent-filter>
-39        </activity>
-40        <activity
-40-->/Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:26:9-29:59
-41            android:name="com.example.redbooklite.ui.detail.DetailActivity"
-41-->/Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:27:13-53
-42            android:exported="false"
-42-->/Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:28:13-37
-43            android:windowSoftInputMode="adjustNothing" />
-43-->/Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:29:13-56
-44        <activity
-44-->/Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:31:9-34:58
-45            android:name="com.example.redbooklite.ui.publish.PublishActivity"
-45-->/Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:32:13-55
-46            android:exported="false"
-46-->/Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:33:13-37
-47            android:windowSoftInputMode="adjustResize" />
-47-->/Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:34:13-55
-48
-49        <provider
-50            android:name="androidx.core.content.FileProvider"
-50-->/Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:37:13-62
-51            android:authorities="com.example.redbooklite.fileprovider"
-51-->/Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:38:13-64
+17    <permission
+17-->[androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b8a2a8627e380b233b4f33d157fdca31/transformed/core-1.16.0/AndroidManifest.xml:22:5-24:47
+18        android:name="com.example.redbooklite.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+18-->[androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b8a2a8627e380b233b4f33d157fdca31/transformed/core-1.16.0/AndroidManifest.xml:23:9-81
+19        android:protectionLevel="signature" />
+19-->[androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b8a2a8627e380b233b4f33d157fdca31/transformed/core-1.16.0/AndroidManifest.xml:24:9-44
+20
+21    <uses-permission android:name="com.example.redbooklite.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+21-->[androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b8a2a8627e380b233b4f33d157fdca31/transformed/core-1.16.0/AndroidManifest.xml:26:5-97
+21-->[androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b8a2a8627e380b233b4f33d157fdca31/transformed/core-1.16.0/AndroidManifest.xml:26:22-94
+22
+23    <application
+23-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:10:5-65:19
+24        android:name="com.example.redbooklite.RedBookApp"
+24-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:11:9-35
+25        android:allowBackup="true"
+25-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:12:9-35
+26        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+26-->[androidx.core:core:1.16.0] /Users/tontonmac/.gradle/caches/8.13/transforms/b8a2a8627e380b233b4f33d157fdca31/transformed/core-1.16.0/AndroidManifest.xml:28:18-86
+27        android:debuggable="true"
+28        android:extractNativeLibs="false"
+29        android:icon="@mipmap/ic_launcher"
+29-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:13:9-43
+30        android:label="@string/app_name"
+30-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:14:9-41
+31        android:networkSecurityConfig="@xml/network_security_config"
+31-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:18:9-69
+32        android:supportsRtl="true"
+32-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:15:9-35
+33        android:testOnly="true"
+34        android:theme="@style/Theme.RedBookLite"
+34-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:16:9-49
+35        android:usesCleartextTraffic="true" >
+35-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:17:9-44
+36        <activity
+36-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:21:9-29:20
+37            android:name="com.example.redbooklite.ui.auth.LoginActivity"
+37-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:22:13-50
+38            android:exported="true"
+38-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:23:13-36
+39            android:windowSoftInputMode="adjustResize" >
+39-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:24:13-55
+40            <intent-filter>
+40-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:25:13-28:29
+41                <action android:name="android.intent.action.MAIN" />
+41-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:26:17-69
+41-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:26:25-66
+42
+43                <category android:name="android.intent.category.LAUNCHER" />
+43-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:27:17-77
+43-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:27:27-74
+44            </intent-filter>
+45        </activity>
+46        <activity
+46-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:31:9-34:59
+47            android:name="com.example.redbooklite.MainActivity"
+47-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:32:13-41
+48            android:exported="true"
+48-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:33:13-36
+49            android:windowSoftInputMode="adjustNothing" />
+49-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:34:13-56
+50        <activity
+50-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:36:9-39:59
+51            android:name="com.example.redbooklite.ui.detail.DetailActivity"
+51-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:37:13-53
 52            android:exported="false"
-52-->/Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:39:13-37
-53            android:grantUriPermissions="true" >
-53-->/Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:40:13-47
-54            <meta-data
-54-->/Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:41:13-43:54
-55                android:name="android.support.FILE_PROVIDER_PATHS"
-55-->/Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:42:17-67
-56                android:resource="@xml/file_paths" />
-56-->/Users/tontonmac/Documents/RedBookLite/app/src/main/AndroidManifest.xml:43:17-51
-57        </provider>
-58        <provider
-58-->[androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/10410b4728869653d7c7f94f56706690/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
-59            android:name="androidx.startup.InitializationProvider"
-59-->[androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/10410b4728869653d7c7f94f56706690/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
-60            android:authorities="com.example.redbooklite.androidx-startup"
-60-->[androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/10410b4728869653d7c7f94f56706690/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
-61            android:exported="false" >
-61-->[androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/10410b4728869653d7c7f94f56706690/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
-62            <meta-data
-62-->[androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/10410b4728869653d7c7f94f56706690/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
-63                android:name="androidx.emoji2.text.EmojiCompatInitializer"
-63-->[androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/10410b4728869653d7c7f94f56706690/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
-64                android:value="androidx.startup" />
-64-->[androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/10410b4728869653d7c7f94f56706690/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
-65            <meta-data
-65-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/a0dcbcdc0503f80818de1007a88f787c/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
-66                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
-66-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/a0dcbcdc0503f80818de1007a88f787c/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
-67                android:value="androidx.startup" />
-67-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/a0dcbcdc0503f80818de1007a88f787c/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
-68            <meta-data
-68-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
-69                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
-69-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
-70                android:value="androidx.startup" />
-70-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
-71        </provider>
-72
-73        <receiver
-73-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
-74            android:name="androidx.profileinstaller.ProfileInstallReceiver"
-74-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
-75            android:directBootAware="false"
-75-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
-76            android:enabled="true"
-76-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
-77            android:exported="true"
-77-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
-78            android:permission="android.permission.DUMP" >
-78-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
-79            <intent-filter>
-79-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
-80                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
-80-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
-80-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
-81            </intent-filter>
-82            <intent-filter>
-82-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
-83                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
-83-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
-83-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
-84            </intent-filter>
-85            <intent-filter>
-85-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
-86                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
-86-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
-86-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
-87            </intent-filter>
-88            <intent-filter>
-88-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
-89                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
-89-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
-89-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/6a1552d09639d9088661b26b4d90d613/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
-90            </intent-filter>
-91        </receiver>
-92    </application>
-93
-94</manifest>
+52-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:38:13-37
+53            android:windowSoftInputMode="adjustNothing" />
+53-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:39:13-56
+54        <activity
+54-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:41:9-44:58
+55            android:name="com.example.redbooklite.ui.publish.PublishActivity"
+55-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:42:13-55
+56            android:exported="false"
+56-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:43:13-37
+57            android:windowSoftInputMode="adjustResize" />
+57-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:44:13-55
+58        <activity
+58-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:46:9-49:59
+59            android:name="com.example.redbooklite.ui.author.AuthorProfileActivity"
+59-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:47:13-60
+60            android:exported="false"
+60-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:48:13-37
+61            android:windowSoftInputMode="adjustNothing" />
+61-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:49:13-56
+62        <activity
+62-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:51:9-54:58
+63            android:name="com.example.redbooklite.ui.search.SearchActivity"
+63-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:52:13-53
+64            android:exported="false"
+64-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:53:13-37
+65            android:windowSoftInputMode="adjustResize" />
+65-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:54:13-55
+66
+67        <provider
+68            android:name="androidx.core.content.FileProvider"
+68-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:57:13-62
+69            android:authorities="com.example.redbooklite.fileprovider"
+69-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:58:13-64
+70            android:exported="false"
+70-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:59:13-37
+71            android:grantUriPermissions="true" >
+71-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:60:13-47
+72            <meta-data
+72-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:61:13-63:54
+73                android:name="android.support.FILE_PROVIDER_PATHS"
+73-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:62:17-67
+74                android:resource="@xml/file_paths" />
+74-->/Users/tontonmac/Documents/Final_coursework/app/src/main/AndroidManifest.xml:63:17-51
+75        </provider>
+76        <provider
+76-->[androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/17e431a022a88c73ce85aa15abaabe6c/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+77            android:name="androidx.startup.InitializationProvider"
+77-->[androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/17e431a022a88c73ce85aa15abaabe6c/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+78            android:authorities="com.example.redbooklite.androidx-startup"
+78-->[androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/17e431a022a88c73ce85aa15abaabe6c/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+79            android:exported="false" >
+79-->[androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/17e431a022a88c73ce85aa15abaabe6c/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+80            <meta-data
+80-->[androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/17e431a022a88c73ce85aa15abaabe6c/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+81                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+81-->[androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/17e431a022a88c73ce85aa15abaabe6c/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+82                android:value="androidx.startup" />
+82-->[androidx.emoji2:emoji2:1.3.0] /Users/tontonmac/.gradle/caches/8.13/transforms/17e431a022a88c73ce85aa15abaabe6c/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+83            <meta-data
+83-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/f8890526e38f7a8a31601793f476b29d/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+84                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+84-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/f8890526e38f7a8a31601793f476b29d/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+85                android:value="androidx.startup" />
+85-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/tontonmac/.gradle/caches/8.13/transforms/f8890526e38f7a8a31601793f476b29d/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+86            <meta-data
+86-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+87                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+87-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+88                android:value="androidx.startup" />
+88-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+89        </provider>
+90
+91        <receiver
+91-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+92            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+92-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+93            android:directBootAware="false"
+93-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+94            android:enabled="true"
+94-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+95            android:exported="true"
+95-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+96            android:permission="android.permission.DUMP" >
+96-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+97            <intent-filter>
+97-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+98                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+98-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+98-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+99            </intent-filter>
+100            <intent-filter>
+100-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+101                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+101-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+101-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+102            </intent-filter>
+103            <intent-filter>
+103-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+104                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+104-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+104-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+105            </intent-filter>
+106            <intent-filter>
+106-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+107                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+107-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+107-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/tontonmac/.gradle/caches/8.13/transforms/ab38eec3e5b64f430579ef7a931bcf68/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+108            </intent-filter>
+109        </receiver>
+110    </application>
+111
+112</manifest>

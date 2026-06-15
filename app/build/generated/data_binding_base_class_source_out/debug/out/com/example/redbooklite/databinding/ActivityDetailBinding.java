@@ -6,10 +6,10 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.FrameLayout;
 import android.widget.ImageView;
-import android.widget.LinearLayout;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
+import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
 import com.example.redbooklite.R;
@@ -19,19 +19,22 @@ import java.lang.String;
 
 public final class ActivityDetailBinding implements ViewBinding {
   @NonNull
-  private final LinearLayout rootView;
+  private final CoordinatorLayout rootView;
+
+  @NonNull
+  public final FrameLayout btnBack;
 
   @NonNull
   public final FrameLayout btnLike;
+
+  @NonNull
+  public final ImageView ivDetailAvatar;
 
   @NonNull
   public final ImageView ivDetailCover;
 
   @NonNull
   public final ImageView ivDetailLike;
-
-  @NonNull
-  public final LinearLayout llDetailInfo;
 
   @NonNull
   public final TextView tvDetailAuthor;
@@ -45,16 +48,17 @@ public final class ActivityDetailBinding implements ViewBinding {
   @NonNull
   public final TextView tvDetailTitle;
 
-  private ActivityDetailBinding(@NonNull LinearLayout rootView, @NonNull FrameLayout btnLike,
+  private ActivityDetailBinding(@NonNull CoordinatorLayout rootView, @NonNull FrameLayout btnBack,
+      @NonNull FrameLayout btnLike, @NonNull ImageView ivDetailAvatar,
       @NonNull ImageView ivDetailCover, @NonNull ImageView ivDetailLike,
-      @NonNull LinearLayout llDetailInfo, @NonNull TextView tvDetailAuthor,
-      @NonNull TextView tvDetailBody, @NonNull TextView tvDetailLikeCount,
-      @NonNull TextView tvDetailTitle) {
+      @NonNull TextView tvDetailAuthor, @NonNull TextView tvDetailBody,
+      @NonNull TextView tvDetailLikeCount, @NonNull TextView tvDetailTitle) {
     this.rootView = rootView;
+    this.btnBack = btnBack;
     this.btnLike = btnLike;
+    this.ivDetailAvatar = ivDetailAvatar;
     this.ivDetailCover = ivDetailCover;
     this.ivDetailLike = ivDetailLike;
-    this.llDetailInfo = llDetailInfo;
     this.tvDetailAuthor = tvDetailAuthor;
     this.tvDetailBody = tvDetailBody;
     this.tvDetailLikeCount = tvDetailLikeCount;
@@ -63,7 +67,7 @@ public final class ActivityDetailBinding implements ViewBinding {
 
   @Override
   @NonNull
-  public LinearLayout getRoot() {
+  public CoordinatorLayout getRoot() {
     return rootView;
   }
 
@@ -88,9 +92,21 @@ public final class ActivityDetailBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
+      id = R.id.btnBack;
+      FrameLayout btnBack = ViewBindings.findChildViewById(rootView, id);
+      if (btnBack == null) {
+        break missingId;
+      }
+
       id = R.id.btnLike;
       FrameLayout btnLike = ViewBindings.findChildViewById(rootView, id);
       if (btnLike == null) {
+        break missingId;
+      }
+
+      id = R.id.ivDetailAvatar;
+      ImageView ivDetailAvatar = ViewBindings.findChildViewById(rootView, id);
+      if (ivDetailAvatar == null) {
         break missingId;
       }
 
@@ -103,12 +119,6 @@ public final class ActivityDetailBinding implements ViewBinding {
       id = R.id.ivDetailLike;
       ImageView ivDetailLike = ViewBindings.findChildViewById(rootView, id);
       if (ivDetailLike == null) {
-        break missingId;
-      }
-
-      id = R.id.llDetailInfo;
-      LinearLayout llDetailInfo = ViewBindings.findChildViewById(rootView, id);
-      if (llDetailInfo == null) {
         break missingId;
       }
 
@@ -136,9 +146,9 @@ public final class ActivityDetailBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivityDetailBinding((LinearLayout) rootView, btnLike, ivDetailCover,
-          ivDetailLike, llDetailInfo, tvDetailAuthor, tvDetailBody, tvDetailLikeCount,
-          tvDetailTitle);
+      return new ActivityDetailBinding((CoordinatorLayout) rootView, btnBack, btnLike,
+          ivDetailAvatar, ivDetailCover, ivDetailLike, tvDetailAuthor, tvDetailBody,
+          tvDetailLikeCount, tvDetailTitle);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

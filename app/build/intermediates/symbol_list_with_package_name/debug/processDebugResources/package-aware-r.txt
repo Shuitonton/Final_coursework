@@ -1121,6 +1121,7 @@ attr suffixText
 attr suffixTextAppearance
 attr suffixTextColor
 attr suggestionRowLayout
+attr swipeRefreshLayoutProgressSpinnerBackgroundColor
 attr switchMinWidth
 attr switchPadding
 attr switchStyle
@@ -3008,8 +3009,10 @@ drawable abc_textfield_search_material
 drawable abc_vector_test
 drawable avd_hide_password
 drawable avd_show_password
+drawable bg_back_btn
 drawable bg_btn_publish
 drawable bg_cover_placeholder
+drawable bg_input_field
 drawable bg_message_dot
 drawable btn_checkbox_checked_mtrl
 drawable btn_checkbox_checked_to_unchecked_mtrl_animation
@@ -3025,6 +3028,7 @@ drawable design_ic_visibility_off
 drawable design_password_eye
 drawable design_snackbar_background
 drawable ic_arrow_back_black_24
+drawable ic_arrow_down
 drawable ic_call_answer
 drawable ic_call_answer_low
 drawable ic_call_answer_video
@@ -3038,6 +3042,7 @@ drawable ic_launcher_background
 drawable ic_launcher_foreground
 drawable ic_like
 drawable ic_like_filled
+drawable ic_lock
 drawable ic_m3_chip_check
 drawable ic_m3_chip_checked_circle
 drawable ic_m3_chip_close
@@ -3045,6 +3050,7 @@ drawable ic_mtrl_checked_circle
 drawable ic_mtrl_chip_checked_black
 drawable ic_mtrl_chip_checked_circle
 drawable ic_mtrl_chip_close_circle
+drawable ic_person
 drawable ic_post
 drawable ic_search_black_24
 drawable indeterminate_static
@@ -3225,8 +3231,18 @@ id bounce
 id bounceBoth
 id bounceEnd
 id bounceStart
+id btnBack
+id btnCategoryAll
+id btnCategoryFashion
+id btnCategoryFood
+id btnCategoryTravel
 id btnLike
+id btnLogin
+id btnLogout
 id btnPublish
+id btnRegister
+id btnRetry
+id btnSearch
 id buttonPanel
 id cache_measures
 id callMeasure
@@ -3242,6 +3258,7 @@ id chain2
 id chains
 id checkbox
 id checked
+id chipGroup
 id chronometer
 id circle_center
 id clear_text
@@ -3311,7 +3328,10 @@ id enterAlways
 id enterAlwaysCollapsed
 id escape
 id etContent
+id etPassword
+id etSearch
 id etTitle
+id etUsername
 id exitUntilCollapsed
 id expand_activities_button
 id expanded_menu
@@ -3365,15 +3385,20 @@ id inward
 id is_pooling_container_tag
 id italic
 id item_touch_helper_previous_elevation
+id ivAuthorAvatar
+id ivBack
 id ivCover
+id ivDetailAvatar
 id ivDetailCover
 id ivDetailLike
 id ivLike
+id ivProfileAvatar
 id ivPublishCover
 id jumpToEnd
 id jumpToStart
 id labeled
 id layout
+id layoutEmpty
 id left
 id leftToRight
 id legacy
@@ -3382,7 +3407,6 @@ id line3
 id linear
 id listMode
 id list_item
-id llDetailInfo
 id llFooter
 id m3_side_sheet
 id marquee
@@ -3498,6 +3522,9 @@ id pooling_container_listener_holder_tag
 id position
 id postLayout
 id pressed
+id progressAuth
+id progressLoading
+id progressProfile
 id progress_circular
 id progress_horizontal
 id radio
@@ -3511,8 +3538,11 @@ id right_icon
 id right_side
 id rounded
 id row_index_key
+id rvAuthor
 id rvFeed
+id rvMarket
 id rvProfile
+id rvSearchResult
 id save_non_transition_alpha
 id save_overlay_view
 id sawtooth
@@ -3574,8 +3604,11 @@ id stretch
 id submenuarrow
 id submit_area
 id supportScrollUp
+id swipeRefresh
+id tabLiked
 id tabMessage
 id tabMode
+id tabMyNotes
 id tabPublish
 id tag_accessibility_actions
 id tag_accessibility_clickable_spans
@@ -3628,14 +3661,22 @@ id transition_scene_layoutid_cache
 id transition_transform
 id triangle
 id tvAuthor
+id tvAuthorTitle
 id tvCoverHint
 id tvDetailAuthor
 id tvDetailBody
 id tvDetailLikeCount
 id tvDetailTitle
 id tvEmpty
+id tvError
 id tvLikeCount
+id tvLikeReceived
+id tvLikedCount
+id tvNoteCount
 id tvPageTitle
+id tvProfileId
+id tvProfileName
+id tvSearchEmpty
 id tvTabHome
 id tvTabMarket
 id tvTabMe
@@ -3781,9 +3822,12 @@ layout abc_search_dropdown_item_icons_2line
 layout abc_search_view
 layout abc_select_dialog_material
 layout abc_tooltip
+layout activity_author_profile
 layout activity_detail
+layout activity_login
 layout activity_main
 layout activity_publish
+layout activity_search
 layout custom_dialog
 layout design_bottom_navigation_item
 layout design_bottom_sheet_dialog
@@ -3801,6 +3845,7 @@ layout design_navigation_menu_item
 layout design_text_input_end_icon
 layout design_text_input_start_icon
 layout fragment_feed
+layout fragment_market
 layout fragment_profile
 layout ime_base_split_test_activity
 layout ime_secondary_split_test_activity
@@ -3915,6 +3960,10 @@ string call_notification_hang_up_action
 string call_notification_incoming_text
 string call_notification_ongoing_text
 string call_notification_screening_text
+string category_all
+string category_fashion
+string category_food
+string category_travel
 string character_counter_content_description
 string character_counter_overflowed_content_description
 string character_counter_pattern
@@ -3935,6 +3984,8 @@ string hint_title
 string icon_content_description
 string item_view_role_description
 string like_format
+string loading
+string logout
 string m3_exceed_max_badge_text_suffix
 string m3_ref_typeface_brand_medium
 string m3_ref_typeface_brand_regular
@@ -3951,6 +4002,7 @@ string m3_sys_motion_easing_linear
 string m3_sys_motion_easing_standard
 string m3_sys_motion_easing_standard_accelerate
 string m3_sys_motion_easing_standard_decelerate
+string market_title
 string material_clock_display_divider
 string material_clock_toggle_content_description
 string material_hour_24h_suffix
@@ -4035,6 +4087,7 @@ string mtrl_switch_track_decoration_path
 string mtrl_switch_track_path
 string mtrl_timepicker_cancel
 string mtrl_timepicker_confirm
+string network_error
 string password_toggle_content_description
 string path_password_eye
 string path_password_eye_mask_strike_through
@@ -4045,6 +4098,7 @@ string publish_need_cover
 string publish_need_title
 string publish_success
 string publish_title
+string search_hint
 string search_menu_title
 string searchbar_scrolling_view_behavior
 string searchview_clear_text_content_description
@@ -5319,6 +5373,7 @@ styleable State android_id constraints
 styleable StateListDrawable android_dither android_visible android_variablePadding android_constantSize android_enterFadeDuration android_exitFadeDuration
 styleable StateListDrawableItem android_drawable
 styleable StateSet defaultState
+styleable SwipeRefreshLayout swipeRefreshLayoutProgressSpinnerBackgroundColor
 styleable SwitchCompat android_textOn android_textOff android_thumb showText splitTrack switchMinWidth switchPadding switchTextAppearance thumbTextPadding thumbTint thumbTintMode track trackTint trackTintMode
 styleable SwitchMaterial useMaterialThemeColors
 styleable TabItem android_icon android_layout android_text
@@ -5340,3 +5395,4 @@ styleable ViewStubCompat android_id android_layout android_inflatedId
 styleable ViewTransition android_id SharedValue SharedValueId clearsTag duration ifTagNotSet ifTagSet motionInterpolator motionTarget onStateTransition pathMotionArc setsTag transitionDisable upDuration viewTransitionMode
 styleable include constraintSet
 xml file_paths
+xml network_security_config

@@ -22,6 +22,9 @@ public final class ItemNoteBinding implements ViewBinding {
   private final ConstraintLayout rootView;
 
   @NonNull
+  public final ImageView ivAuthorAvatar;
+
+  @NonNull
   public final ImageView ivCover;
 
   @NonNull
@@ -39,10 +42,11 @@ public final class ItemNoteBinding implements ViewBinding {
   @NonNull
   public final TextView tvTitle;
 
-  private ItemNoteBinding(@NonNull ConstraintLayout rootView, @NonNull ImageView ivCover,
-      @NonNull ImageView ivLike, @NonNull LinearLayout llFooter, @NonNull TextView tvAuthor,
-      @NonNull TextView tvLikeCount, @NonNull TextView tvTitle) {
+  private ItemNoteBinding(@NonNull ConstraintLayout rootView, @NonNull ImageView ivAuthorAvatar,
+      @NonNull ImageView ivCover, @NonNull ImageView ivLike, @NonNull LinearLayout llFooter,
+      @NonNull TextView tvAuthor, @NonNull TextView tvLikeCount, @NonNull TextView tvTitle) {
     this.rootView = rootView;
+    this.ivAuthorAvatar = ivAuthorAvatar;
     this.ivCover = ivCover;
     this.ivLike = ivLike;
     this.llFooter = llFooter;
@@ -78,6 +82,12 @@ public final class ItemNoteBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
+      id = R.id.ivAuthorAvatar;
+      ImageView ivAuthorAvatar = ViewBindings.findChildViewById(rootView, id);
+      if (ivAuthorAvatar == null) {
+        break missingId;
+      }
+
       id = R.id.ivCover;
       ImageView ivCover = ViewBindings.findChildViewById(rootView, id);
       if (ivCover == null) {
@@ -114,8 +124,8 @@ public final class ItemNoteBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ItemNoteBinding((ConstraintLayout) rootView, ivCover, ivLike, llFooter, tvAuthor,
-          tvLikeCount, tvTitle);
+      return new ItemNoteBinding((ConstraintLayout) rootView, ivAuthorAvatar, ivCover, ivLike,
+          llFooter, tvAuthor, tvLikeCount, tvTitle);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

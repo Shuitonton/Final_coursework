@@ -4,29 +4,63 @@ package com.example.redbooklite.databinding;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.Button;
+import android.widget.LinearLayout;
+import android.widget.ProgressBar;
+import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.recyclerview.widget.RecyclerView;
+import androidx.swiperefreshlayout.widget.SwipeRefreshLayout;
 import androidx.viewbinding.ViewBinding;
+import androidx.viewbinding.ViewBindings;
 import com.example.redbooklite.R;
 import java.lang.NullPointerException;
 import java.lang.Override;
+import java.lang.String;
 
 public final class FragmentFeedBinding implements ViewBinding {
   @NonNull
-  private final RecyclerView rootView;
+  private final LinearLayout rootView;
+
+  @NonNull
+  public final Button btnRetry;
+
+  @NonNull
+  public final LinearLayout chipGroup;
+
+  @NonNull
+  public final LinearLayout layoutEmpty;
+
+  @NonNull
+  public final ProgressBar progressLoading;
 
   @NonNull
   public final RecyclerView rvFeed;
 
-  private FragmentFeedBinding(@NonNull RecyclerView rootView, @NonNull RecyclerView rvFeed) {
+  @NonNull
+  public final SwipeRefreshLayout swipeRefresh;
+
+  @NonNull
+  public final TextView tvError;
+
+  private FragmentFeedBinding(@NonNull LinearLayout rootView, @NonNull Button btnRetry,
+      @NonNull LinearLayout chipGroup, @NonNull LinearLayout layoutEmpty,
+      @NonNull ProgressBar progressLoading, @NonNull RecyclerView rvFeed,
+      @NonNull SwipeRefreshLayout swipeRefresh, @NonNull TextView tvError) {
     this.rootView = rootView;
+    this.btnRetry = btnRetry;
+    this.chipGroup = chipGroup;
+    this.layoutEmpty = layoutEmpty;
+    this.progressLoading = progressLoading;
     this.rvFeed = rvFeed;
+    this.swipeRefresh = swipeRefresh;
+    this.tvError = tvError;
   }
 
   @Override
   @NonNull
-  public RecyclerView getRoot() {
+  public LinearLayout getRoot() {
     return rootView;
   }
 
@@ -47,12 +81,56 @@ public final class FragmentFeedBinding implements ViewBinding {
 
   @NonNull
   public static FragmentFeedBinding bind(@NonNull View rootView) {
-    if (rootView == null) {
-      throw new NullPointerException("rootView");
+    // The body of this method is generated in a way you would not otherwise write.
+    // This is done to optimize the compiled bytecode for size and performance.
+    int id;
+    missingId: {
+      id = R.id.btnRetry;
+      Button btnRetry = ViewBindings.findChildViewById(rootView, id);
+      if (btnRetry == null) {
+        break missingId;
+      }
+
+      id = R.id.chipGroup;
+      LinearLayout chipGroup = ViewBindings.findChildViewById(rootView, id);
+      if (chipGroup == null) {
+        break missingId;
+      }
+
+      id = R.id.layoutEmpty;
+      LinearLayout layoutEmpty = ViewBindings.findChildViewById(rootView, id);
+      if (layoutEmpty == null) {
+        break missingId;
+      }
+
+      id = R.id.progressLoading;
+      ProgressBar progressLoading = ViewBindings.findChildViewById(rootView, id);
+      if (progressLoading == null) {
+        break missingId;
+      }
+
+      id = R.id.rvFeed;
+      RecyclerView rvFeed = ViewBindings.findChildViewById(rootView, id);
+      if (rvFeed == null) {
+        break missingId;
+      }
+
+      id = R.id.swipeRefresh;
+      SwipeRefreshLayout swipeRefresh = ViewBindings.findChildViewById(rootView, id);
+      if (swipeRefresh == null) {
+        break missingId;
+      }
+
+      id = R.id.tvError;
+      TextView tvError = ViewBindings.findChildViewById(rootView, id);
+      if (tvError == null) {
+        break missingId;
+      }
+
+      return new FragmentFeedBinding((LinearLayout) rootView, btnRetry, chipGroup, layoutEmpty,
+          progressLoading, rvFeed, swipeRefresh, tvError);
     }
-
-    RecyclerView rvFeed = (RecyclerView) rootView;
-
-    return new FragmentFeedBinding((RecyclerView) rootView, rvFeed);
+    String missingId = rootView.getResources().getResourceName(id);
+    throw new NullPointerException("Missing required view with ID: ".concat(missingId));
   }
 }

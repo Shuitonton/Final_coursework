@@ -4,7 +4,9 @@ package com.example.redbooklite.databinding;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
-import android.widget.FrameLayout;
+import android.widget.ImageView;
+import android.widget.LinearLayout;
+import android.widget.ProgressBar;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -18,24 +20,68 @@ import java.lang.String;
 
 public final class FragmentProfileBinding implements ViewBinding {
   @NonNull
-  private final FrameLayout rootView;
+  private final LinearLayout rootView;
+
+  @NonNull
+  public final TextView btnLogout;
+
+  @NonNull
+  public final ImageView ivProfileAvatar;
+
+  @NonNull
+  public final ProgressBar progressProfile;
 
   @NonNull
   public final RecyclerView rvProfile;
 
   @NonNull
+  public final TextView tabLiked;
+
+  @NonNull
+  public final TextView tabMyNotes;
+
+  @NonNull
   public final TextView tvEmpty;
 
-  private FragmentProfileBinding(@NonNull FrameLayout rootView, @NonNull RecyclerView rvProfile,
-      @NonNull TextView tvEmpty) {
+  @NonNull
+  public final TextView tvLikeReceived;
+
+  @NonNull
+  public final TextView tvLikedCount;
+
+  @NonNull
+  public final TextView tvNoteCount;
+
+  @NonNull
+  public final TextView tvProfileId;
+
+  @NonNull
+  public final TextView tvProfileName;
+
+  private FragmentProfileBinding(@NonNull LinearLayout rootView, @NonNull TextView btnLogout,
+      @NonNull ImageView ivProfileAvatar, @NonNull ProgressBar progressProfile,
+      @NonNull RecyclerView rvProfile, @NonNull TextView tabLiked, @NonNull TextView tabMyNotes,
+      @NonNull TextView tvEmpty, @NonNull TextView tvLikeReceived, @NonNull TextView tvLikedCount,
+      @NonNull TextView tvNoteCount, @NonNull TextView tvProfileId,
+      @NonNull TextView tvProfileName) {
     this.rootView = rootView;
+    this.btnLogout = btnLogout;
+    this.ivProfileAvatar = ivProfileAvatar;
+    this.progressProfile = progressProfile;
     this.rvProfile = rvProfile;
+    this.tabLiked = tabLiked;
+    this.tabMyNotes = tabMyNotes;
     this.tvEmpty = tvEmpty;
+    this.tvLikeReceived = tvLikeReceived;
+    this.tvLikedCount = tvLikedCount;
+    this.tvNoteCount = tvNoteCount;
+    this.tvProfileId = tvProfileId;
+    this.tvProfileName = tvProfileName;
   }
 
   @Override
   @NonNull
-  public FrameLayout getRoot() {
+  public LinearLayout getRoot() {
     return rootView;
   }
 
@@ -60,9 +106,39 @@ public final class FragmentProfileBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
+      id = R.id.btnLogout;
+      TextView btnLogout = ViewBindings.findChildViewById(rootView, id);
+      if (btnLogout == null) {
+        break missingId;
+      }
+
+      id = R.id.ivProfileAvatar;
+      ImageView ivProfileAvatar = ViewBindings.findChildViewById(rootView, id);
+      if (ivProfileAvatar == null) {
+        break missingId;
+      }
+
+      id = R.id.progressProfile;
+      ProgressBar progressProfile = ViewBindings.findChildViewById(rootView, id);
+      if (progressProfile == null) {
+        break missingId;
+      }
+
       id = R.id.rvProfile;
       RecyclerView rvProfile = ViewBindings.findChildViewById(rootView, id);
       if (rvProfile == null) {
+        break missingId;
+      }
+
+      id = R.id.tabLiked;
+      TextView tabLiked = ViewBindings.findChildViewById(rootView, id);
+      if (tabLiked == null) {
+        break missingId;
+      }
+
+      id = R.id.tabMyNotes;
+      TextView tabMyNotes = ViewBindings.findChildViewById(rootView, id);
+      if (tabMyNotes == null) {
         break missingId;
       }
 
@@ -72,7 +148,39 @@ public final class FragmentProfileBinding implements ViewBinding {
         break missingId;
       }
 
-      return new FragmentProfileBinding((FrameLayout) rootView, rvProfile, tvEmpty);
+      id = R.id.tvLikeReceived;
+      TextView tvLikeReceived = ViewBindings.findChildViewById(rootView, id);
+      if (tvLikeReceived == null) {
+        break missingId;
+      }
+
+      id = R.id.tvLikedCount;
+      TextView tvLikedCount = ViewBindings.findChildViewById(rootView, id);
+      if (tvLikedCount == null) {
+        break missingId;
+      }
+
+      id = R.id.tvNoteCount;
+      TextView tvNoteCount = ViewBindings.findChildViewById(rootView, id);
+      if (tvNoteCount == null) {
+        break missingId;
+      }
+
+      id = R.id.tvProfileId;
+      TextView tvProfileId = ViewBindings.findChildViewById(rootView, id);
+      if (tvProfileId == null) {
+        break missingId;
+      }
+
+      id = R.id.tvProfileName;
+      TextView tvProfileName = ViewBindings.findChildViewById(rootView, id);
+      if (tvProfileName == null) {
+        break missingId;
+      }
+
+      return new FragmentProfileBinding((LinearLayout) rootView, btnLogout, ivProfileAvatar,
+          progressProfile, rvProfile, tabLiked, tabMyNotes, tvEmpty, tvLikeReceived, tvLikedCount,
+          tvNoteCount, tvProfileId, tvProfileName);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

@@ -21,9 +21,7 @@ class NoteLocalStore(context: Context) {
     private val _notes = MutableStateFlow<List<Note>>(emptyList())
     val notes: StateFlow<List<Note>> = _notes.asStateFlow()
 
-    init {
-        loadFromFile()
-    }
+    init { loadFromFile() }
 
     private fun loadFromFile() {
         scope.launch {
@@ -31,50 +29,40 @@ class NoteLocalStore(context: Context) {
                 if (jsonFile.exists()) {
                     val json = jsonFile.readText()
                     val type = object : TypeToken<List<Note>>() {}.type
-                    val list: List<Note> = gson.fromJson(json, type) ?: emptyList()
-                    _notes.value = list
-                } else {
-                    // First launch: load seed data
-                    val seed = SeedData.generate()
-                    _notes.value = seed
-                    saveToFile(seed)
+                    _notes.value = gson.fromJson(json, type) ?: emptyList()
                 }
-            } catch (e: Exception) {
-                _notes.value = SeedData.generate()
-            }
+            } catch (_: Exception) { }
         }
     }
 
     private fun saveToFile(list: List<Note>) {
-        try {
-            val json = gson.toJson(list)
-            jsonFile.writeText(json)
-            _notes.value = list
-        } catch (e: Exception) {
-            e.printStackTrace()
-        }
+        try { jsonFile.writeText(gson.toJson(list)); _notes.value = list }
+        catch (_: Exception) { }
     }
+
+    fun setNotes(list: List<Note>) { saveToFile(list) }
 
     fun getAll(): StateFlow<List<Note>> = notes
 
+    fun getById(id: Long): Note? = _notes.value.find { it.id == id }
+
+    fun getByAuthor(authorName: String): List<Note> = _notes.value.filter { it.authorName == authorName }
+
+    fun getByCategory(category: String): List<Note> =
+        if (category == "all") _notes.value else _notes.value.filter { it.category == category }
+
+    fun search(keyword: String): List<Note> =
+        _notes.value.filter { it.title.contains(keyword, ignoreCase = true) }
+
+    fun getMine(): List<Note> = _notes.value.filter { it.isMine }
+
+    fun getLiked(): List<Note> = _notes.value.filter { it.isLiked }
+
+    fun updateLikeState(noteId: Long, likeCount: Int, isLiked: Boolean) {
+        _notes.value = _notes.value.map { if (it.id == noteId) it.copy(likeCount = likeCount, isLiked = isLiked) else it }
+    }
+
     fun addNote(note: Note) {
-        val updated = _notes.value.toMutableList()
-        updated.add(0, note) // newest first
-        saveToFile(updated)
-    }
-
-    fun getById(id: String): Note? {
-        return _notes.value.find { it.id == id }
-    }
-
-    fun updateLikeCount(id: String, newCount: Int) {
-        val updated = _notes.value.map { note ->
-            if (note.id == id) note.copy(likeCount = newCount) else note
-        }
-        saveToFile(updated)
-    }
-
-    fun getMine(): List<Note> {
-        return _notes.value.filter { it.isMine }
+        _notes.value = listOf(note) + _notes.value
     }
 }
